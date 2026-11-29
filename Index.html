@@ -3,9 +3,292 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Kahawa Culture | Home</title>
+
+    <!--<style>
+
+        /* GENERAL PAGE STYLING */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #795515;
+            color: #29150F;
+        }
+
+
+        /* HEADER AND NAVIGATION */
+
+        #header {
+            background-color: #29150F;
+            color: #F3EBDD;
+            padding: 25px;
+            text-align: center;
+        }
+
+        #header h1 {
+            font-size: 36px;
+            margin-bottom: 8px;
+            letter-spacing: 2px;
+        }
+
+        #header p {
+            color: #D9BFA1;
+            font-style: italic;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin-top: 25px;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 12px;
+        }
+
+        nav ul li a {
+            color: #F3EBDD;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #D9A078;
+        }
+
+
+        /* GENERAL SECTION STYLING */
+
+        section {
+            padding: 40px 8%;
+        }
+
+        h2 {
+            color: #48291E;
+            font-size: 28px;
+        }
+
+
+        /* WELCOME SECTION */
+
+        #Welcome_to_KC {
+            text-align: center;
+            background-color: #E8D7C1;
+        }
+
+        #Welcome_to_KC p {
+            line-height: 1.7;
+        }
+
+        #Welcome_to_KC img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+        }
+
+
+        /* BUTTON STYLING */
+
+        button {
+            background-color: #A65F40;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #48291E;
+        }
+
+
+        /* CUSTOMER FAVOURITES */
+
+        #Customer_Favourites {
+            text-align: center;
+        }
+
+        #Customer_Favourites ul {
+            list-style-type: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .Favourite_Product {
+            border: 1px solid #D9BFA1;
+            padding: 12px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        .Favourite_Product figure {
+            margin: 0;
+        }
+
+        .Favourite_Product img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .Favourite_Product h3 {
+            color: #48291E;
+        }
+
+        .Favourite_Product p {
+            line-height: 1.6;
+        }
+
+        .Favourite_Product a {
+            text-decoration: none;
+        }
+
+    </style><!-->
 </head>
 <body>
-    
+   <section id="header">
+    <h1><strong>Kahawa Culture</strong></h1>
+    <p>Rooted in Africa. Breathing life into every cup.</p>
+    <nav>
+        <ul>
+            <li><a href="Index.html">Home</a></li>
+            <li><a href="Menu.html">Menu</a></li>
+            <li><a href="Order.html">Order</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about_us.html">About Us</a></li>
+        </ul>
+    </nav>
+   </section>
+    <br>
+    <section id="Welcome_to_KC">
+    <h2><u>Welcome to Kahawa Culture</u></h2>
+    <p>We are passionate about bringing the rich tradition of African coffee to the world. Our journey began with a simple mission: to share the authentic taste of coffee that has been cherished for generations.</p>
+    <a href="Menu.html"><button>Explore Our Menu</button></a>
+    <br><br>
+    <p>Our coffee. Our Culture. Your moment.</p>
+    <br><br>
+    <img src="images/Kenya_Coffee.jpg" alt="African Coffee" width="500" height="300">
+    </section>
+    <br><br>
+    <section id="Customer_Favourites">
+        <h2><u>Customer Favourites</u></h2>
+        <br>
+        <ul>
+            <li>
+                <article class="Favourite_Product">
+                    <figure>
+                    <h3>Classic Cappuccino</h3>
+                        <img src="images/Cappuchino.jpg" alt="Classic Cappuccino" width="200" height="150">
+                        <figcaption> Our Classic Cappuccino</figcaption>
+                    </figure>
+                    <h3>Classic Cappuccino</h3>
+                    <p><em>A perfect balance of espresso, steamed milk, and foam, creating a rich and creamy experience.</em></p>
+                    <p><strong>Price:</strong> Ksh 250</p>
+                    <a href="Order.html"><button>Order Cappuccino</button></a>
+
+                </article>
+            </li>
+            <li>
+                <article class="Favourite_Product">
+                    <figure>
+                    <h3>Caramel Latte</h3>
+                        <img src="images/Caramel Latte.jpg" alt="Caramel Latte" width="200" height="150">
+                        <figcaption> Our Caramel Latte</figcaption>
+                    </figure>
+                    <h3>Caramel Latte</h3>
+                    <p><em>A delicious blend of espresso, steamed milk, and rich caramel syrup, creating a sweet and satisfying experience.</em></p>
+                    <p><strong>Price:</strong> Ksh 200</p>
+                    <a href="Order.html"><button>Order Caramel Latte</button></a>
+
+                </article>
+            </li>
+            <li>
+                <article class="Favourite_Product">
+                    <figure>
+                    <h3>Kenyan Masala Tea</h3>
+                        <img src="Images/Kenyan Masala Tea.jpg" alt="Kenyan Masala Tea" width="200" height="150">
+                        <figcaption> Our Kenyan Masala Tea</figcaption>
+                    </figure>
+                    <h3>Kenyan Masala Tea</h3>
+                    <p><em>A aromatic blend of Kenyan tea leaves and warm spices, creating a comforting and invigorating experience.</em></p>
+                    <p><strong>Price:</strong> Ksh 300</p>
+                    <a href="Order.html"><button>Order Kenyan Masala Tea</button></a>
+
+                </article>
+            </li>
+            <li>
+                <article class="Favourite_Product">
+                    <figure>
+                    <h3>Espresso</h3>
+                        <img src="Images/Espresso.jpg" alt="Espresso" width="200" height="150">
+                        <figcaption> Our Espresso</figcaption>
+                    </figure>
+                    <h3>Espresso</h3>
+                    <p><em>A bold and intense shot of espresso, delivering a rich and concentrated coffee experience.</em></p>
+                    <p><strong>Price:</strong> Ksh 150</p>
+                    <a href="Order.html"><button>Order Espresso</button></a>
+
+                </article>
+            </li>
+        </ul>
+    </section>
+    <br><br>
+<section id="Explore">
+    <h2><u>Explore Our Menu</u></h2>
+    <p>Discover the diverse range of coffee and tea offerings that we have carefully curated to satisfy every palate. From classic favorites to unique blends, our menu is a journey through the rich flavors of Africa.</p>
+    <ul>
+        <li><strong>Hot Chocolate:</strong> A rich and creamy drink made with melted chocolate and steamed milk.</li>
+        <li><strong>Pastries:</strong> A variety of freshly baked pastries to complement your beverage.</li>
+        <li><strong>Sandwiches:</strong> A selection of fresh, made-to-order sandwiches.</li>
+        <li><strong>Fresh Juice:</strong> A refreshing blend of fresh fruits and vegetables for a healthy boost.</li>
+        <li><strong>Deserts:</strong> Sweet and indulgent treats to satisfy your sweet tooth.</li>
+    </ul>
+    <a href="Menu.html"><button>View Full Menu</button></a>
+
+</section>
+<br><br>
+<section id="Our_Story">
+    <h2><u>A Taste of African Heritage</u></h2>
+    <p>Kahawa Culture celebrates the people and traditions of Africa through our carefully crafted beverages and welcoming atmosphere.</p>
+    <a href="about_us.html"><button>Read Our Story</button></a>
+</section>
+<section id="Feedback">
+    <h2><u>What Our Customers Say</u></h2>
+    <blockquote>
+        <p>"Kahawa Culture has transformed my coffee experience. The flavors are authentic and the atmosphere is inviting. I can't get enough of their cappuccino!"</p>
+        <footer>- A Satisfied Customer</footer>
+    </blockquote>   
+    <blockquote>
+        <p>"The Kenyan Masala Tea is a revelation! The spices are perfectly balanced, and it warms you from the inside out. I highly recommend it!"</p>
+        <footer>- Another Happy Customer</footer>
+    </blockquote>
+    <p>Your thoughts and opinions are important to us. Please share your experience and help us improve our services.</p>
+    <a href="Feedback.html"><button>Give Feedback</button></a>
+</section>
+<section id="Contact_Us">
+    <h2>Kahawa Culture</h2>
+    <p> Rooted in Africa. Brewed for everyone.</p>
+
+    <p><u>Contact Us</u></p>
+    <p>If you have any questions, suggestions, or inquiries, please don't hesitate to reach out to us. We value your feedback and look forward to hearing from you.</p>
+    <a href="contact.html">Contact Us   | </a>
+    <a href="Menu.html">Menu    | </a>
+    <a href="about_us.html">About Us</a>
+</section>
+<footer>
+    <p>&copy; 2026 Kahawa Culture. All rights reserved.</p>
+
 </body>
 </html>
