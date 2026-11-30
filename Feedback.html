@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Coffee Shop - Customer Feedback</title>
+</head>
+
+<body>
+
+    <!-- Main heading -->
+    <h1>Customer Feedback</h1>
+
+    <p>
+        Thank you for visiting our coffee shop!
+        We would love to hear about your experience.
+    </p>
+
+    <!-- Feedback form -->
+    <form>
+
+        <!-- Customer details -->
+        <h2>Your Details</h2>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <br><br>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+
+        <br><br>
+
+        <!-- Service rating -->
+        <h2>Rate Our Service</h2>
+
+        <p>How would you rate our service?</p>
+
+        <input type="radio" id="excellent" name="service" value="Excellent">
+        <label for="excellent">Excellent</label>
+
+        <br>
+
+        <input type="radio" id="good" name="service" value="Good">
+        <label for="good">Good</label>
+
+        <br>
+
+        <input type="radio" id="average" name="service" value="Average">
+        <label for="average">Average</label>
+
+        <br>
+
+        <input type="radio" id="poor" name="service" value="Poor">
+        <label for="poor">Poor</label>
+
+        <br><br>
+
+        <!-- Star rating -->
+        <h2>Rate Our Coffee</h2>
+
+        <p>How many stars would you give our coffee?</p>
+
+        <input type="radio" id="one" name="rating" value="1">
+        <label for="one">1 Star</label>
+
+        <input type="radio" id="two" name="rating" value="2">
+        <label for="two">2 Stars</label>
+
+        <input type="radio" id="three" name="rating" value="3">
+        <label for="three">3 Stars</label>
+
+        <input type="radio" id="four" name="rating" value="4">
+        <label for="four">4 Stars</label>
+
+        <input type="radio" id="five" name="rating" value="5">
+        <label for="five">5 Stars</label>
+
+        <br><br>
+
+        <!-- Customer comments -->
+        <h2>Your Comments</h2>
+
+        <label for="comments">
+            Tell us about your experience:
+        </label>
+
+        <br><br>
+
+        <textarea id="comments" name="comments"
+        rows="5" cols="40"
+        placeholder="Write your feedback here..."></textarea>
+
+        <br><br>
+
+        <!-- Submit button -->
+        <input type="submit" value="Submit Feedback">
+
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</body>
+</html>
