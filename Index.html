@@ -5,15 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Kahawa Culture☕ | Home</title>
-    <link rel="icon" type="image/jpeg" href="images/Favicon.jpeg">
+    <link rel="icon" type="image/jpeg" href="images/Favicon2.jpeg">
 
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
    <section id="header">
+      <div id="snow-container"></div>
     <img src="images/Logo.jpeg" alt="Kahawa Culture logo" id="logo">
     <p>Rooted in Africa. Breathing life into every cup.</p>
-    <nav>
+   
+</section>
+
+ <nav>
         <ul>
             <li><a href="Index.html">Home</a></li>
             <li><a href="Menu.html">Menu</a></li>
@@ -21,9 +25,14 @@
             <li><a href="contact.html">Contact</a></li>
             <li><a href="about_us.html">About Us</a></li>
             <li><a href="Feedback.html">Feedback</a></li>
+            <div class="admin-link">
+                <li><a href="admin.html">Staff Portal</a></li>
+    </div>
+            
         </ul>
     </nav>
-   </section>
+
+    
 
    <div class="pattern-divider"></div>
 
@@ -77,7 +86,7 @@
                         <figcaption> Our Kenyan Masala Tea</figcaption>
                     </figure>
                     <h3>Kenyan Masala Tea</h3>
-                    <p><em>A aromatic blend of Kenyan tea leaves and warm spices, creating a comforting and invigorating experience.</em></p>
+                    <p><em>An aromatic blend of Kenyan tea leaves and warm spices, creating a comforting and invigorating experience.</em></p>
                     <p><strong>Price:</strong> Ksh 300</p>
                     <a href="Order.html"><button>Order Kenyan Masala Tea</button></a>
 
@@ -100,6 +109,63 @@
         </ul>
     </section>
     <br><br>
+
+    <section id="Christmas_Special">
+    <h2>🎄 Its Tiiiiimeeee 🎁</h2>
+    <p class="dates">
+        Festive offers · 1 Dec to 31 Dec
+    </p>
+
+    <div class="countdown-wrapper" id="christmas-countdown">
+        <p class="countdown-label" id="countdown-status">Countdown to Christmas Day:</p>
+        <div class="countdown-boxes">
+            <div class="time-box">
+                <span id="cd-days">00</span>
+                <small>Days</small>
+            </div>
+            <div class="time-box">
+                <span id="cd-hours">00</span>
+                <small>Hours</small>
+            </div>
+            <div class="time-box">
+                <span id="cd-mins">00</span>
+                <small>Mins</small>
+            </div>
+            <div class="time-box">
+                <span id="cd-secs">00</span>
+                <small>Secs</small>
+            </div>
+        </div>
+    </div>
+
+    <div class="OfferStatement">
+        <p>🎄 CHRISTMAS IS BREWING AT KAHAWA CULTURE! ☕</p>
+        <p>Sip into the festive season with irresistible offers on your favourite coffees, delicious pastries and more!</p>
+        <p>Because Christmas tastes better with a little Kahawa Culture. ❤️</p>     
+        <p>✨ Festive Deals. Unforgettable Sips. Endless Cheer!</p>
+    </div>
+       
+    <div class="offer-grid">
+        <div class="offer-card">
+            <h3>🎅 Santa's Spiced Latte</h3>
+            <p>Espresso, steamed milk, cinnamon and a hint of ginger.</p>
+            <p class="price">Ksh 280</p>
+        </div>
+        <div class="offer-card">
+            <h3>🎁 Festive Combo</h3>
+            <p>Any hot drink plus a freshly baked pastry.</p>
+            <p class="price">Ksh 350</p>
+        </div>
+        <div class="offer-card">
+            <h3>⭐ Share the Joy</h3>
+            <p>Buy 2 Kenyan Masala Teas, get the 3rd free.</p>
+            <p class="price">Ksh 600</p>
+        </div>
+    </div>
+
+    <a href="Order.html"><button>Order Your Christmas Treat</button></a>
+</section>
+
 <section id="Explore">
     <h2><u>Explore Our Menu</u></h2>
     <p>Discover the diverse range of coffee and tea offerings that we have carefully curated to satisfy every palate. From classic favorites to unique blends, our menu is a journey through the rich flavors of Africa.</p>
@@ -108,7 +174,7 @@
         <li><strong>Pastries:</strong> A variety of freshly baked pastries to complement your beverage.</li>
         <li><strong>Sandwiches:</strong> A selection of fresh, made-to-order sandwiches.</li>
         <li><strong>Fresh Juice:</strong> A refreshing blend of fresh fruits and vegetables for a healthy boost.</li>
-        <li><strong>Deserts:</strong> Sweet and indulgent treats to satisfy your sweet tooth.</li>
+        <li><strong>Desserts:</strong> Sweet and indulgent treats to satisfy your sweet tooth.</li>
     </ul>
     <a href="Menu.html"><button>View Full Menu</button></a>
 
@@ -145,6 +211,6 @@
 <footer>
     <p>&copy; 2026 Kahawa Culture. All rights reserved.</p>
 </footer>
-
+<script src="Script.js"></script>
 </body>
 </html>
