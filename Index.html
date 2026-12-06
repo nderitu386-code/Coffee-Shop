@@ -4,183 +4,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Kahawa Culture | Home</title>
-    <link rel="icon" type="image/jpeg" href="images/Favicon.jpeg">
+    <title>Kahawa Culture☕ | Home</title>
+    <link rel="icon" type="image/jpeg" href="images/Favicon2.jpeg">
 
-    <!--<style>
-
-        /* GENERAL PAGE STYLING */
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #795515;
-            color: #29150F;
-        }
-
-
-        /* HEADER AND NAVIGATION */
-
-        #header {
-            background-color: #29150F;
-            color: #F3EBDD;
-            padding: 25px;
-            text-align: center;
-        }
-
-        #header h1 {
-            font-size: 36px;
-            margin-bottom: 8px;
-            letter-spacing: 2px;
-        }
-
-        #header p {
-            color: #D9BFA1;
-            font-style: italic;
-        }
-
-        nav ul {
-            list-style-type: none;
-            padding: 0;
-            margin-top: 25px;
-        }
-
-        nav ul li {
-            display: inline;
-            margin: 0 12px;
-        }
-
-        nav ul li a {
-            color: #F3EBDD;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        nav ul li a:hover {
-            color: #D9A078;
-        }
-
-
-        /* GENERAL SECTION STYLING */
-
-        section {
-            padding: 40px 8%;
-        }
-
-        h2 {
-            color: #48291E;
-            font-size: 28px;
-        }
-
-
-        /* WELCOME SECTION */
-
-        #Welcome_to_KC {
-            text-align: center;
-            background-color: #E8D7C1;
-        }
-
-        #Welcome_to_KC p {
-            line-height: 1.7;
-        }
-
-        #Welcome_to_KC img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 12px;
-        }
-
-
-        /* BUTTON STYLING */
-
-        button {
-            background-color: #A65F40;
-            color: white;
-            border: none;
-            padding: 12px 22px;
-            border-radius: 5px;
-            cursor: pointer;
-            font-weight: bold;
-        }
-
-        button:hover {
-            background-color: #48291E;
-        }
-
-
-        /* CUSTOMER FAVOURITES */
-
-        #Customer_Favourites {
-            text-align: center;
-        }
-
-        #Customer_Favourites ul {
-            list-style-type: none;
-            padding: 0;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-            gap: 25px;
-        }
-
-        .Favourite_Product {
-            border: 1px solid #D9BFA1;
-            padding: 12px;
-            background-color: white;
-            border-radius: 10px;
-        }
-
-        .Favourite_Product figure {
-            margin: 0;
-        }
-
-        .Favourite_Product img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 8px;
-        }
-
-        .Favourite_Product h3 {
-            color: #48291E;
-        }
-
-        .Favourite_Product p {
-            line-height: 1.6;
-        }
-
-        .Favourite_Product a {
-            text-decoration: none;
-        }
-
-    </style><!-->
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
    <section id="header">
-    <h1><strong>Kahawa Culture</strong></h1>
+      <div id="snow-container"></div>
+    <img src="images/Logo.jpeg" alt="Kahawa Culture logo" id="logo">
     <p>Rooted in Africa. Breathing life into every cup.</p>
-    <nav>
+   
+</section>
+
+ <nav>
         <ul>
             <li><a href="Index.html">Home</a></li>
             <li><a href="Menu.html">Menu</a></li>
             <li><a href="Order.html">Order</a></li>
             <li><a href="contact.html">Contact</a></li>
             <li><a href="about_us.html">About Us</a></li>
+            <li><a href="Feedback.html">Feedback</a></li>
+            <div class="admin-link">
+                <li><a href="admin.html">Staff Portal</a></li>
+    </div>
+            
         </ul>
     </nav>
-   </section>
-    <br>
+
+    
+
+   <div class="pattern-divider"></div>
+
     <section id="Welcome_to_KC">
-    <h2><u>Welcome to Kahawa Culture</u></h2>
+    <h2><u>Welcome to Kahawa Culture☕</u></h2>
     <p>We are passionate about bringing the rich tradition of African coffee to the world. Our journey began with a simple mission: to share the authentic taste of coffee that has been cherished for generations.</p>
     <a href="Menu.html"><button>Explore Our Menu</button></a>
     <br><br>
     <p>Our coffee. Our Culture. Your moment.</p>
     <br><br>
-    <img src="images/Kenya_Coffee.jpg" alt="African Coffee" width="500" height="300">
+    <img src="images/Coffee aesthetic.jpg" alt="African Coffee" width="500" height="300">
     </section>
     <br><br>
     <section id="Customer_Favourites">
@@ -223,7 +86,7 @@
                         <figcaption> Our Kenyan Masala Tea</figcaption>
                     </figure>
                     <h3>Kenyan Masala Tea</h3>
-                    <p><em>A aromatic blend of Kenyan tea leaves and warm spices, creating a comforting and invigorating experience.</em></p>
+                    <p><em>An aromatic blend of Kenyan tea leaves and warm spices, creating a comforting and invigorating experience.</em></p>
                     <p><strong>Price:</strong> Ksh 300</p>
                     <a href="Order.html"><button>Order Kenyan Masala Tea</button></a>
 
@@ -246,6 +109,63 @@
         </ul>
     </section>
     <br><br>
+
+    <section id="Christmas_Special">
+    <h2>🎄 Its Tiiiiimeeee 🎁</h2>
+    <p class="dates">
+        Festive offers · 1 Dec to 31 Dec
+    </p>
+
+    <div class="countdown-wrapper" id="christmas-countdown">
+        <p class="countdown-label" id="countdown-status">Countdown to Christmas Day:</p>
+        <div class="countdown-boxes">
+            <div class="time-box">
+                <span id="cd-days">00</span>
+                <small>Days</small>
+            </div>
+            <div class="time-box">
+                <span id="cd-hours">00</span>
+                <small>Hours</small>
+            </div>
+            <div class="time-box">
+                <span id="cd-mins">00</span>
+                <small>Mins</small>
+            </div>
+            <div class="time-box">
+                <span id="cd-secs">00</span>
+                <small>Secs</small>
+            </div>
+        </div>
+    </div>
+
+    <div class="OfferStatement">
+        <p>🎄 CHRISTMAS IS BREWING AT KAHAWA CULTURE! ☕</p>
+        <p>Sip into the festive season with irresistible offers on your favourite coffees, delicious pastries and more!</p>
+        <p>Because Christmas tastes better with a little Kahawa Culture. ❤️</p>     
+        <p>✨ Festive Deals. Unforgettable Sips. Endless Cheer!</p>
+    </div>
+       
+    <div class="offer-grid">
+        <div class="offer-card">
+            <h3>🎅 Santa's Spiced Latte</h3>
+            <p>Espresso, steamed milk, cinnamon and a hint of ginger.</p>
+            <p class="price">Ksh 280</p>
+        </div>
+        <div class="offer-card">
+            <h3>🎁 Festive Combo</h3>
+            <p>Any hot drink plus a freshly baked pastry.</p>
+            <p class="price">Ksh 350</p>
+        </div>
+        <div class="offer-card">
+            <h3>⭐ Share the Joy</h3>
+            <p>Buy 2 Kenyan Masala Teas, get the 3rd free.</p>
+            <p class="price">Ksh 600</p>
+        </div>
+    </div>
+
+    <a href="Order.html"><button>Order Your Christmas Treat</button></a>
+</section>
+
 <section id="Explore">
     <h2><u>Explore Our Menu</u></h2>
     <p>Discover the diverse range of coffee and tea offerings that we have carefully curated to satisfy every palate. From classic favorites to unique blends, our menu is a journey through the rich flavors of Africa.</p>
@@ -254,7 +174,7 @@
         <li><strong>Pastries:</strong> A variety of freshly baked pastries to complement your beverage.</li>
         <li><strong>Sandwiches:</strong> A selection of fresh, made-to-order sandwiches.</li>
         <li><strong>Fresh Juice:</strong> A refreshing blend of fresh fruits and vegetables for a healthy boost.</li>
-        <li><strong>Deserts:</strong> Sweet and indulgent treats to satisfy your sweet tooth.</li>
+        <li><strong>Desserts:</strong> Sweet and indulgent treats to satisfy your sweet tooth.</li>
     </ul>
     <a href="Menu.html"><button>View Full Menu</button></a>
 
@@ -279,7 +199,7 @@
     <a href="Feedback.html"><button>Give Feedback</button></a>
 </section>
 <section id="Contact_Us">
-    <h2>Kahawa Culture</h2>
+    <h2>Kahawa Culture☕</h2>
     <p> Rooted in Africa. Brewed for everyone.</p>
 
     <p><u>Contact Us</u></p>
@@ -291,6 +211,6 @@
 <footer>
     <p>&copy; 2026 Kahawa Culture. All rights reserved.</p>
 </footer>
-
+<script src="Script.js"></script>
 </body>
 </html>
