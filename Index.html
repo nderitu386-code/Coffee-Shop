@@ -3,12 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="Kahawa Culture - A Coffee Shop that celebrates African coffee culture. Explore our menu, order your favorite drinks, and experience the rich flavors of Africa.">
+    <meta name="color-scheme" content="light dark">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chango&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
     <title>Kahawa Culture☕ | Home</title>
     <link rel="icon" type="image/jpeg" href="images/Favicon2.jpeg">
 
     <link rel="stylesheet" href="styles.css">
-</head>
+    </head>
 <body>
    <section id="header">
       <div id="snow-container"></div>
@@ -25,6 +29,7 @@
             <li><a href="contact.html">Contact</a></li>
             <li><a href="about_us.html">About Us</a></li>
             <li><a href="Feedback.html">Feedback</a></li>
+            <li><button id="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button></li>
             <div class="admin-link">
                 <li><a href="admin.html">Staff Portal</a></li>
     </div>
@@ -180,11 +185,71 @@
 
 </section>
 <br><br>
-<section id="Our_Story">
-    <h2><u>A Taste of African Heritage</u></h2>
-    <p>Kahawa Culture celebrates the people and traditions of Africa through our carefully crafted beverages and welcoming atmosphere.</p>
-    <a href="about_us.html"><button>Read Our Story</button></a>
+
+<section id="allergy">
+  <h2>Allergy &amp; Dietary Information</h2>
+  <p class="allergy-info">
+    If you have a food allergy or intolerance, please tell our staff before
+    ordering. Our dishes may contain or come into contact with the items
+    below, and we cannot guarantee any dish is completely free of them.
+  </p>
+
+  <h3>Contains</h3>
+  <ul class="allergy-list">
+    <li><span class="icon-chip"><img src="images/Gluten.jpg" alt="" width="49" height="49"></span><span>Contains gluten</span></li>
+    <li><span class="icon-chip"><img src="images/Dairy.jpg" alt="" width="49" height="49"></span><span>Contains dairy</span></li>
+    <li><span class="icon-chip"><img src="images/Eggs.jpg" alt="" width="49" height="49"></span><span>Contains eggs</span></li>
+    <li><span class="icon-chip"><img src="images/Peanut.jpg" alt="" width="49" height="49"></span><span>Contains peanuts</span></li>
+    <li><span class="icon-chip"><img src="images/Tree nuts.jpg" alt="" width="49" height="49"></span><span>Contains tree nuts</span></li>
+    <li><span class="icon-chip"><img src="images/Soy.jpg" alt="" width="49" height="49"></span><span>Contains soy</span></li>
+    <li><span class="icon-chip"><img src="images/Sea Food.jpg" alt="" width="49" height="49"></span><span>Contains seafood</span></li>
+    <li><span class="icon-chip"><img src="images/Sesame.jpg" alt="" width="49" height="49"></span><span>Contains sesame</span></li>
+    <li><span class="icon-chip"><img src="images/Mustard.jpg" alt="" width="49" height="49"></span><span>Contains mustard</span></li>
+    <li><span class="icon-chip"><img src="images/Celery.jpg" alt="" width="49" height="49"></span><span>Contains celery</span></li>
+    <li><span class="icon-chip"><img src="images/Sulphite.jpg" alt="" width="49" height="49"></span><span>Contains sulphites</span></li>
+    <li><span class="icon-chip"><img src="images/Pork.jpg" alt="" width="49" height="49"></span><span>Contains pork</span></li>
+  </ul>
+
+  <h3>Dietary</h3>
+  <ul class="allergy-list">
+    <li><span class="icon-chip"><img src="images/Vegan.jpg" alt="" width="49" height="49"></span><span>Vegan</span></li>
+    <li class="spicy"><span class="icon-chip"><img src="images/Jalapeno.jpg" alt="" width="49" height="49"></span><span>Spicy</span></li>
+  </ul>
 </section>
+
+<section id="Our_Story">
+  <h2>Our Story</h2>
+
+  <div class="story-grid">
+    <figure>
+      <img src="images/Story.jpg" alt="Hands sharing coffee around a table">
+      <figcaption>Coffee is better shared.</figcaption>
+    </figure>
+
+    <div class="story-text">
+      <p>Kahawa Culture celebrates the people and traditions of Africa
+         through carefully crafted coffee.</p>
+      <blockquote>
+        <p>"Kahawa" is the Swahili word for coffee, and for us it means
+           gathering together.</p>
+      </blockquote>
+      <p>From the highland farms to your cup, every step honors the hands
+         that grow, pick, and brew it.</p>
+    </div>
+  </div>
+
+  <h3>From farm to cup</h3>
+  <ol class="journey">
+    <li><strong>Grown</strong> on the slopes of Kenya's highlands</li>
+    <li><strong>Picked</strong> by hand at peak ripeness</li>
+    <li><strong>Roasted</strong> in small batches</li>
+    <li><strong>Brewed</strong> fresh to order</li>
+    <li><strong>Shared</strong> with you</li>
+  </ol>
+
+  <a href="about_us.html"><button>Read Our Story</button></a>
+</section>
+
 <section id="Feedback">
     <h2><u>What Our Customers Say</u></h2>
     <blockquote>

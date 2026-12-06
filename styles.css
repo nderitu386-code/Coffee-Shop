@@ -2,6 +2,25 @@
     box-sizing: border-box;
 }
 
+/* 1. COLOR VARIABLES: light mode is the default */
+:root {
+  --bg: #fdf6ec;          /* cream */
+  --text: #3b2314;        /* coffee brown */
+  --accent: #b5532a;      /* terracotta */
+  --pill-bg: #f3e3cc;     /* sand */
+  --pill-border: #d9bf9b;
+  --chip-bg: #fffaf2;     /* stays light in BOTH modes */
+}
+
+/* 2. DARK MODE: same names, new values */
+[data-theme="dark"] {
+  --bg: #1e1410;
+  --text: #f3e6d5;
+  --accent: #e0864f;
+  --pill-bg: #33241c;
+  --pill-border: #5a4132;
+}
+
 html {
     scroll-behavior: smooth;
 }
@@ -81,7 +100,7 @@ nav {
     background-color: #F8E8CD;
     z-index: 100;
     text-align: center;
-    padding: 12px 0;
+    padding: 6px 0;
     border-bottom: 3px solid #A65F40;
 }
 nav ul li {
@@ -97,6 +116,27 @@ nav ul li a {
 
 nav ul li a:hover {
     color: #A65F40;
+}
+
+.theme-item {
+  position: absolute;      /* leaves the centered row, like .admin-link */
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0;               /* cancels the 12px margin from nav ul li */
+}
+
+#theme-toggle {
+  background: transparent;
+  border: 2px solid #A65F40;
+  border-radius: 3px;
+  padding: 4px 8px;
+  font-size: 20px;
+  line-height: 1;
+}
+
+#theme-toggle:hover {
+  background: rgba(166, 95, 64, 0.15);   /* soft terracotta tint */
 }
 
 .admin-link {
@@ -396,6 +436,127 @@ button:hover {
 
 #Our_Story h2 { color: #f3ebdd;}
 
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  align-items: center;
+  text-align: left;
+  margin: 25px 0 35px;
+}
+
+#Our_Story figure {
+  margin: 0;
+}
+
+#Our_Story figure img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+#Our_Story figcaption {
+  font-style: italic;
+  margin-top: 8px;
+  text-align: center;
+}
+
+#Our_Story blockquote {
+  margin: 20px 0;
+  padding: 10px 20px;
+  border-left: 4px solid #E0B04A;
+  background: rgba(41, 21, 15, 0.25);
+  font-style: italic;
+}
+
+.journey {
+  list-style: none;
+  counter-reset: step;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  padding: 0;
+  margin: 20px 0 35px;
+}
+
+.journey li {
+  counter-increment: step;
+  background: rgba(41, 21, 15, 0.3);
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.journey li::before {
+  content: counter(step);
+  display: block;
+  font-size: 28px;
+  font-weight: bold;
+  color: #E0B04A;
+}
+
+/* ALLERGY SECTION */ 
+#allergy {
+  background: var(--bg);
+  color: var(--text);
+  padding: 40px 20px;
+  text-align: center;
+}
+
+#allergy h2 {
+  color: var(--accent);
+  text-decoration: underline;   /* replaces the <u> tag */
+}
+
+.allergy-info {
+  max-width: 700px;
+  margin: 0 auto 24px;
+}
+
+/* 4. THE LIST: flex on the PARENT makes pills flow in wrapping rows */
+.allergy-list {
+  list-style: none;             /* no bullet dots */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  padding: 0;
+  margin: 0 0 24px;
+}
+
+/* 5. EACH PILL: flex again, so icon and text sit side by side */
+.allergy-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 16px 6px 6px;
+  background: var(--pill-bg);
+  border: 1px solid var(--pill-border);
+  border-radius: 999px;         /* fully rounded ends */
+}
+
+.allergy-list li:hover {
+  border-color: var(--accent);
+}
+
+.allergy-list li.spicy {
+  border-color: #c0392b;
+}
+
+/* 6. THE ICON TRICK: light chip + multiply removes the JPG's white box */
+.icon-chip {
+  display: flex;                /* removes odd gap under the image */
+  background: var(--chip-bg);
+  border-radius: 50%;
+  padding: 4px;
+}
+
+.icon-chip img {
+  width: 36px;
+  height: 36px;
+  mix-blend-mode: multiply;
+}
+
 /* FEEDBACK SECTION */
 #Feedback {
     background-color: #fbf5ea;
@@ -451,7 +612,7 @@ button:hover {
 
 #Contact_Us h2 {
     color: #f3ebdd;
-    font-family: "chango" cursive;
+    font-family: "chango", cursive;
     font-size: 42px;
     font-weight: normal;
     letter-spacing: 3px;
