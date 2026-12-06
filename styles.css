@@ -629,3 +629,212 @@ button:hover {
     font-size: 14px;
     color: #d9a078;
 }
+
+/* ABOUT US PAGE */
+
+
+/* OUR STORY */
+/* ABOUT US - HERO SECTION */
+
+#About_Hero {
+    background-color: #E3C9A8;
+    color: #29150F;
+    text-align: center;
+    padding: 80px 8%;
+}
+
+#About_Hero h1 {
+    font-size: 45px;
+    color: #29150F;
+    margin-bottom: 20px;
+}
+
+#About_Hero p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* =========================
+   ABOUT US - OUR STORY
+========================= */
+
+.our-story {
+    background-color: #F8E8CD;
+    color: #29150F;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.our-story h2 {
+    color: #48291E;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.story-content {
+    max-width: 900px;
+    margin: auto;
+    text-align: left;
+}
+
+.story-content h3 {
+    color: #A65F40;
+    font-size: 22px;
+    margin-top: 25px;
+}
+
+.story-content p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.story-content ul {
+    line-height: 2;
+    padding-left: 25px;
+}
+
+.story-content blockquote {
+    background-color: #E3C9A8;
+    border-left: 5px solid #A65F40;
+    padding: 20px;
+    margin: 25px 0 10px;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.quote-author {
+    text-align: right;
+    color: #A65F40;
+    font-weight: bold;
+}
+
+
+/* =========================
+   ABOUT US - MISSION & VISION
+========================= */
+
+.mission-vision {
+    background-color: #A65F40;
+    padding: 60px 8%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    text-align: center;
+}
+
+.mission,
+.vision {
+    background-color: #F8E8CD;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.mission-vision h2 {
+    color: #48291E;
+    font-size: 26px;
+}
+
+.mission-vision p {
+    color: #29150F;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   ABOUT US - WHY CHOOSE US
+========================= */
+
+.why-choose-us {
+    background-color: #F3EBDD;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.why-choose-us h2 {
+    color: #48291E;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.why-choose-us > p {
+    color: #29150F;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.reasons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.reason {
+    background-color: #E3C9A8;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+    transition: transform 0.3s ease;
+}
+
+.reason:hover {
+    transform: translateY(-8px);
+}
+
+.reason h3 {
+    color: #A65F40;
+    font-size: 21px;
+}
+
+.reason p {
+    color: #29150F;
+    line-height: 1.7;
+}
+
+
+/* =========================
+   ABOUT US - FOOTER
+========================= */
+
+.footer {
+    background-color: #29150F;
+    color: #F3EBDD;
+    padding: 40px 8%;
+    text-align: center;
+}
+
+.footer h2 {
+    color: #E3C9A8;
+    font-size: 28px;
+}
+
+.footer p {
+    line-height: 1.8;
+}
+
+.footer .copyright {
+    border-top: 1px solid #A65F40;
+    padding-top: 20px;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .mission-vision,
+    .reasons {
+        flex-direction: column;
+    }
+
+    .our-story,
+    .mission-vision,
+    .why-choose-us {
+        padding: 40px 6%;
+    }
+
+}

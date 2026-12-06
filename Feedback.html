@@ -1,111 +1,431 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kahawa Culture | Customer Feedback</title>
+    <title>Kahawa Culture - Customer Feedback</title>
 
-<!DOCTYPE html>
-<html>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #29150F;
+            background-color: #29150F;
+        }
 
+        /* BACKGROUND IMAGE AND OVERLAY */
+
+        #Feedback {
+            min-height: 100vh;
+            padding: 60px 7%;
+
+            background-image:
+                linear-gradient(
+                    rgba(30, 13, 7, 0.72),
+                    rgba(30, 13, 7, 0.82)
+                ),
+                url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1800");
+
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* PAGE HEADING */
+
+        #Feedback h1 {
+            color: #F8E8CD;
+            font-size: 46px;
+            text-align: center;
+            margin: 0 0 12px;
+            letter-spacing: 1px;
+        }
+
+        #Feedback > p {
+            color: #F8E8CD;
+            text-align: center;
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 35px;
+        }
+
+        #Feedback h1::after {
+            content: "";
+            display: block;
+            width: 85px;
+            height: 3px;
+            background: #E0B04A;
+            margin: 15px auto;
+            border-radius: 5px;
+        }
+
+        /* FORM CARD */
+
+        .feedback-form {
+            width: 100%;
+            max-width: 700px;
+            padding: 40px;
+
+            background: rgba(248, 232, 205, 0.96);
+
+            border: 1px solid #D9A078;
+            border-radius: 18px;
+
+            box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45);
+
+            text-align: left;
+        }
+
+        /* FORM HEADINGS */
+
+        .feedback-form h2 {
+            color: #48291E;
+            font-size: 23px;
+            margin-top: 30px;
+            margin-bottom: 18px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #D9A078;
+        }
+
+        .feedback-form h2:first-child {
+            margin-top: 0;
+        }
+
+        .feedback-form p {
+            color: #795515;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        /* CUSTOMER DETAILS */
+
+        .feedback-form label {
+            color: #48291E;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .feedback-form input[type="text"],
+        .feedback-form input[type="email"],
+        .feedback-form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-top: 9px;
+            margin-bottom: 15px;
+
+            border: 1px solid #C89B73;
+            border-radius: 9px;
+
+            background: #FFFCF6;
+            color: #29150F;
+
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+
+            transition: 0.3s ease;
+        }
+
+        .feedback-form input:focus,
+        .feedback-form textarea:focus {
+            outline: none;
+            border-color: #A65F40;
+            box-shadow: 0 0 0 3px rgba(166, 95, 64, 0.18);
+        }
+
+        .feedback-form textarea {
+            resize: vertical;
+            min-height: 130px;
+        }
+
+        /* SERVICE RATING */
+
+        .rating-option {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            margin: 12px 0;
+            padding: 13px 15px;
+
+            background: #FFFCF6;
+            border: 1px solid #E3C9A8;
+            border-radius: 9px;
+
+            transition: 0.3s ease;
+        }
+
+        .rating-option:hover {
+            background: #F1D9B7;
+            transform: translateX(4px);
+        }
+
+        .rating-option input[type="radio"] {
+            accent-color: #A65F40;
+            cursor: pointer;
+        }
+
+        /* COFFEE STAR RATING */
+
+        .coffee-rating {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .coffee-rating input[type="radio"] {
+            display: none;
+        }
+
+        .coffee-rating label {
+            background: #FFFCF6;
+            color: #A65F40;
+
+            border: 1px solid #D9A078;
+            padding: 14px 20px;
+            border-radius: 10px;
+
+            cursor: pointer;
+            font-size: 17px;
+
+            transition: 0.3s ease;
+        }
+
+        .coffee-rating label:hover {
+            background: #E0B04A;
+            color: #29150F;
+            transform: translateY(-3px);
+        }
+
+        .coffee-rating input[type="radio"]:checked + label {
+            background: #A65F40;
+            color: white;
+            border-color: #A65F40;
+            box-shadow: 0 4px 12px rgba(72, 41, 30, 0.2);
+        }
+
+        /* FORM BUTTONS */
+
+        .feedback-form input[type="submit"],
+        .feedback-form input[type="reset"] {
+            padding: 15px 25px;
+            border: none;
+            border-radius: 8px;
+
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 14px;
+
+            margin: 12px 8px 0 0;
+            transition: 0.3s ease;
+        }
+
+        .feedback-form input[type="submit"] {
+            background: #48291E;
+            color: #F8E8CD;
+        }
+
+        .feedback-form input[type="reset"] {
+            background: #E3C9A8;
+            color: #48291E;
+        }
+
+        .feedback-form input[type="submit"]:hover {
+            background: #A65F40;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(72, 41, 30, 0.25);
+        }
+
+        .feedback-form input[type="reset"]:hover {
+            background: #D9A078;
+            transform: translateY(-3px);
+        }
+
+        /* MOBILE RESPONSIVENESS */
+
+        @media screen and (max-width: 600px) {
+
+            #Feedback {
+                padding: 35px 15px;
+                background-attachment: scroll;
+            }
+
+            #Feedback h1 {
+                font-size: 32px;
+            }
+
+            .feedback-form {
+                padding: 23px;
+            }
+
+            .feedback-form h2 {
+                font-size: 19px;
+            }
+
+            .coffee-rating {
+                gap: 7px;
+            }
+
+            .coffee-rating label {
+                padding: 11px 13px;
+                font-size: 15px;
+            }
+
+            .feedback-form input[type="submit"],
+            .feedback-form input[type="reset"] {
+                width: 100%;
+                margin: 8px 0;
+            }
+        }
+
+    </style>
+=======
 <head>
     <title>Kahawa Culture | Customer Feedback</title>
+>>>>>>> c3a29d11148ab4ff0eb7011f0c1ab1b8373d630e
 </head>
 
 <body>
 
-    <!-- Main heading -->
-    <h1>Customer Feedback</h1>
+    <!-- FEEDBACK SECTION -->
 
-    <p>
-        Thank you for visiting our coffee shop!
-        We would love to hear about your experience.
-    </p>
+    <section id="Feedback">
 
-    <!-- Feedback form -->
-    <form>
+        <h1>Customer Feedback</h1>
 
-        <!-- Customer details -->
-        <h2>Your Details</h2>
+        <p>
+            Thank you for visiting Kahawa Culture!
+            <br>
+            We would love to hear about your experience.
+        </p>
 
-        <label for="name">Full Name:</label>
-        <input type="text" id="name" name="name" required>
+        <!-- FEEDBACK FORM -->
 
-        <br><br>
+        <form class="feedback-form">
 
-        <label for="email">Email Address:</label>
-        <input type="email" id="email" name="email" required>
+            <!-- CUSTOMER DETAILS -->
 
-        <br><br>
+            <h2>Your Details</h2>
 
-        <!-- Service rating -->
-        <h2>Rate Our Service</h2>
+            <label for="name">Full Name:</label>
 
-        <p>How would you rate our service?</p>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your full name"
+                required
+            >
 
-        <input type="radio" id="excellent" name="service" value="Excellent">
-        <label for="excellent">Excellent</label>
+            <br><br>
 
-        <br>
+            <label for="email">Email Address:</label>
 
-        <input type="radio" id="good" name="service" value="Good">
-        <label for="good">Good</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email address"
+                required
+            >
 
-        <br>
+            <!-- SERVICE RATING -->
 
-        <input type="radio" id="average" name="service" value="Average">
-        <label for="average">Average</label>
+            <h2>Rate Our Service</h2>
 
-        <br>
+            <p>How would you rate our service?</p>
 
-        <input type="radio" id="poor" name="service" value="Poor">
-        <label for="poor">Poor</label>
+            <div class="rating-option">
+                <input type="radio" id="excellent"
+                    name="service" value="Excellent" required>
+                <label for="excellent">Excellent</label>
+            </div>
 
-        <br><br>
+            <div class="rating-option">
+                <input type="radio" id="good"
+                    name="service" value="Good">
+                <label for="good">Good</label>
+            </div>
 
-        <!-- Star rating -->
-        <h2>Rate Our Coffee</h2>
+            <div class="rating-option">
+                <input type="radio" id="average"
+                    name="service" value="Average">
+                <label for="average">Average</label>
+            </div>
 
-        <p>How many stars would you give our coffee?</p>
+            <div class="rating-option">
+                <input type="radio" id="poor"
+                    name="service" value="Poor">
+                <label for="poor">Poor</label>
+            </div>
 
-        <input type="radio" id="one" name="rating" value="1">
-        <label for="one">1 Star</label>
+            <!-- COFFEE RATING -->
 
-        <input type="radio" id="two" name="rating" value="2">
-        <label for="two">2 Stars</label>
+            <h2>Rate Our Coffee</h2>
 
-        <input type="radio" id="three" name="rating" value="3">
-        <label for="three">3 Stars</label>
+            <p>How many stars would you give our coffee?</p>
 
-        <input type="radio" id="four" name="rating" value="4">
-        <label for="four">4 Stars</label>
+            <div class="coffee-rating">
 
-        <input type="radio" id="five" name="rating" value="5">
-        <label for="five">5 Stars</label>
+                <input type="radio" id="one"
+                    name="rating" value="1" required>
+                <label for="one">★ 1</label>
 
-        <br><br>
+                <input type="radio" id="two"
+                    name="rating" value="2">
+                <label for="two">★ 2</label>
 
-        <!-- Customer comments -->
-        <h2>Your Comments</h2>
+                <input type="radio" id="three"
+                    name="rating" value="3">
+                <label for="three">★ 3</label>
 
-        <label for="comments">
-            Tell us about your experience:
-        </label>
+                <input type="radio" id="four"
+                    name="rating" value="4">
+                <label for="four">★ 4</label>
 
-        <br><br>
+                <input type="radio" id="five"
+                    name="rating" value="5">
+                <label for="five">★ 5</label>
 
-        <textarea id="comments" name="comments"
-        rows="5" cols="40"
-        placeholder="Write your feedback here..."></textarea>
+            </div>
 
-        <br><br>
+            <!-- CUSTOMER COMMENTS -->
 
-        <!-- Submit button -->
-        <input type="submit" value="Submit Feedback">
+            <h2>Your Comments</h2>
 
-        <input type="reset" value="Clear Form">
+            <label for="comments">
+                Tell us about your experience:
+            </label>
 
-    </form>
+            <br><br>
+
+            <textarea
+                id="comments"
+                name="comments"
+                rows="5"
+                placeholder="Write your feedback here..."
+            ></textarea>
+
+            <br><br>
+
+            <!-- SUBMIT AND RESET BUTTONS -->
+
+            <input type="submit" value="Submit Feedback">
+
+            <input type="reset" value="Clear Form">
+
+        </form>
+
+    </section>
 
 </body>
 </html>
