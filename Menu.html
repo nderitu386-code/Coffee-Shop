@@ -1,13 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menu - Kahawa Culture</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Kahawa Culture</title>
+  <link rel="icon" href="Images/Favicon.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chango&family=Kaushan+Script&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="menu.css">
+  <!-- teammates: add your own CSS file here, e.g. coffee.css / meals.css -->
 </head>
-<body>
-    <nav>
+<body class="menu-page">
+<nav>
         <ul>
             <li><a href="Index.html">Home</a></li>
             <li><a href="Menu.html">Menu</a></li>
@@ -15,7 +21,130 @@
             <li><a href="contact.html">Contact</a></li>
             <li><a href="about_us.html">About Us</a></li>
             <li><a href="Feedback.html">Feedback</a></li>
+            <li><button id="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button></li>
+            <div class="admin-link">
+                <li><a href="admin.html">Staff Portal</a></li>
+    </div>
+            
         </ul>
     </nav>
+
+  <header class="menu-hero">
+    <p class="menu-kicker">Karibu · Welcome</p>
+    <h1>Our Menu</h1>
+    <p class="menu-tagline">Brewed with heritage. Baked with love. Pick a corner of Africa and taste it.</p>
+    <div class="jump-chips">
+      <a href="#coffee">Coffee</a>
+      <a href="#bakery">Bakery</a>
+      <a href="#appetizers">Meals</a>
+    </div>
+  </header>
+  <div class="kente-band"></div>
+
+  <main class="menu-wrap">
+
+    <!-- SECTION 1: coffee (teammate) -->
+    <section id="coffee">
+    </section>
+
+    <!-- SECTION 2: bakery (you) -->
+    <section id="bakery">
+      <div class="bakery-head">
+        <p class="bakery-kicker">Fresh from our ovens</p>
+        <h2>Bakery</h2>
+        <p>Kahawa Culture isn't only coffee. We've got your cravings covered too:
+           warm, golden and baked fresh every morning.</p>
+        <div id="bakery-chips" class="jump-chips"></div>
+      </div>
+
+      <div id="bakery-content"></div>
+
+      <dialog id="order-dialog">
+        <form method="dialog" id="order-form">
+          <img id="od-img" alt="">
+          <div class="od-body">
+            <h3 id="od-name"></h3>
+            <p id="od-desc"></p>
+            <p class="od-allergens">Contains: <span id="od-allergens"></span></p>
+
+            <div class="qty-row">
+              <span>Quantity</span>
+              <button type="button" id="qty-minus" aria-label="Fewer">−</button>
+              <input type="number" id="od-qty" min="1" value="1">
+              <button type="button" id="qty-plus" aria-label="More">+</button>
+            </div>
+
+            <label class="field">Allergies / notes
+              <textarea id="od-notes" rows="2" placeholder="e.g. no nuts, please"></textarea>
+            </label>
+
+            <div class="choices">
+              <label class="choice"><input type="radio" name="od-method" value="0" checked> Pick up <small>Free</small></label>
+              <label class="choice"><input type="radio" name="od-method" value="100"> Delivery <small>+KSh 100</small></label>
+            </div>
+
+            <p class="od-total">Total: KSh <output id="od-total">0</output></p>
+            <div class="od-buttons">
+              <button value="cancel" class="ghost">Cancel</button>
+              <button value="confirm">Add to order</button>
+            </div>
+          </div>
+        </form>
+      </dialog>
+    </section>
+
+    <!-- SECTION 3: appetizers (teammate) -->
+    <section id="appetizers">
+    </section>
+
+  </main>
+
+  <div id="cart-chip" class="cart-chip" aria-live="polite"></div>
+
+  <script src="Script.js"></script>
+  <script src="bakery.js"></script>
+<section id="allergy">
+  <h2>Allergy &amp; Dietary Information</h2>
+  <p class="allergy-info">
+    If you have a food allergy or intolerance, please tell our staff before
+    ordering. Our dishes may contain or come into contact with the items
+    below, and we cannot guarantee any dish is completely free of them.
+  </p>
+
+  <h3>Contains</h3>
+  <ul class="allergy-list">
+    <li><span class="icon-chip"><img src="images/Gluten.jpg" alt="" width="49" height="49"></span><span>Contains gluten</span></li>
+    <li><span class="icon-chip"><img src="images/Dairy.jpg" alt="" width="49" height="49"></span><span>Contains dairy</span></li>
+    <li><span class="icon-chip"><img src="images/Eggs.jpg" alt="" width="49" height="49"></span><span>Contains eggs</span></li>
+    <li><span class="icon-chip"><img src="images/Peanut.jpg" alt="" width="49" height="49"></span><span>Contains peanuts</span></li>
+    <li><span class="icon-chip"><img src="images/Tree nuts.jpg" alt="" width="49" height="49"></span><span>Contains tree nuts</span></li>
+    <li><span class="icon-chip"><img src="images/Soy.jpg" alt="" width="49" height="49"></span><span>Contains soy</span></li>
+    <li><span class="icon-chip"><img src="images/Sea Food.jpg" alt="" width="49" height="49"></span><span>Contains seafood</span></li>
+    <li><span class="icon-chip"><img src="images/Sesame.jpg" alt="" width="49" height="49"></span><span>Contains sesame</span></li>
+    <li><span class="icon-chip"><img src="images/Mustard.jpg" alt="" width="49" height="49"></span><span>Contains mustard</span></li>
+    <li><span class="icon-chip"><img src="images/Celery.jpg" alt="" width="49" height="49"></span><span>Contains celery</span></li>
+    <li><span class="icon-chip"><img src="images/Sulphite.jpg" alt="" width="49" height="49"></span><span>Contains sulphites</span></li>
+    <li><span class="icon-chip"><img src="images/Pork.jpg" alt="" width="49" height="49"></span><span>Contains pork</span></li>
+  </ul>
+
+  <h3>Dietary</h3>
+  <ul class="allergy-list">
+    <li><span class="icon-chip"><img src="images/Vegan.jpg" alt="" width="49" height="49"></span><span>Vegan</span></li>
+    <li class="spicy"><span class="icon-chip"><img src="images/Jalapeno.jpg" alt="" width="49" height="49"></span><span>Spicy</span></li>
+  </ul>
+</section>
+<section id="Contact_Us">
+    <h2>Kahawa Culture☕</h2>
+    <p> Rooted in Africa. Brewed for everyone.</p>
+
+    <p><u>Contact Us</u></p>
+    <p>If you have any questions, suggestions, or inquiries, please don't hesitate to reach out to us. We value your feedback and look forward to hearing from you.</p>
+    <a href="contact.html">Contact Us   | </a>
+    <a href="Index.html">Home    | </a>
+    <a href="about_us.html">About Us</a>
+</section>
+<footer>
+    <p>&copy; 2026 Kahawa Culture. All rights reserved.</p>
+</footer>
 </body>
 </html>

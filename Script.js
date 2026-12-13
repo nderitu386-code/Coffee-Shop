@@ -67,3 +67,4 @@ document.addEventListener("DOMContentLoaded", function () {
     updateChristmasCountdown();
     setInterval(updateChristmasCountdown, 1000);
 });
+

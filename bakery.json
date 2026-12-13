@@ -1,0 +1,28 @@
+{
+  "bakery": [
+    { "name": "Mandazi", "price": 40, "category": "African Favourites", "image": "Images/Mandazi.jpg", "desc": "Soft, lightly sweet East African doughnut with a hint of cardamom.", "allergens": ["Gluten", "Dairy", "Eggs"] },
+    { "name": "Mahamri", "price": 50, "category": "African Favourites", "image": "Images/Mahamri.jpg", "desc": "Swahili coconut-milk bread, fried golden and perfect with chai.", "allergens": ["Gluten"] },
+    { "name": "Kaimati", "price": 80, "category": "African Favourites", "image": "Images/Kaimati.jpg", "desc": "Crisp sugar-glazed dumplings from the Kenyan coast.", "allergens": ["Gluten"] },
+    { "name": "Coconut Bun", "price": 70, "category": "African Favourites", "image": "Images/Coconut Bun.jpg", "desc": "Fluffy bun filled with sweet toasted coconut.", "allergens": ["Gluten", "Dairy", "Eggs"] },
+    { "name": "Beef Samosa", "price": 100, "category": "African Favourites", "image": "Images/Beef Samosa.jpg", "desc": "Crispy pastry with spiced minced beef, a street-food favourite.", "allergens": ["Gluten"] },
+
+    { "name": "Butter Croissant", "price": 150, "category": "Pastries", "image": "Images/Butter Croisant.jpg", "desc": "Flaky, buttery layers baked fresh daily.", "allergens": ["Gluten", "Dairy", "Eggs"] },
+    { "name": "Pain au Chocolat", "price": 180, "category": "Pastries", "image": "Images/Pain au Chocolat.jpg", "desc": "Croissant dough wrapped around dark chocolate.", "allergens": ["Gluten", "Dairy", "Eggs", "Soy"] },
+    { "name": "Cinnamon Roll", "price": 200, "category": "Pastries", "image": "Images/Cinnamon Roll.jpg", "desc": "Warm swirl with cinnamon sugar and cream glaze.", "allergens": ["Gluten", "Dairy", "Eggs"] },
+    { "name": "Almond Croissant", "price": 220, "category": "Pastries", "image": "Images/Almond Croissant.jpg", "desc": "Twice-baked with almond cream and toasted flakes.", "allergens": ["Gluten", "Dairy", "Eggs", "Tree nuts"] },
+
+    { "name": "Chocolate Cake", "price": 250, "category": "Cakes", "image": "Images/Chocolate Cake.jpg", "desc": "Rich, moist chocolate layers with ganache.", "allergens": ["Gluten", "Dairy", "Eggs", "Soy"] },
+    { "name": "Carrot Cake", "price": 230, "category": "Cakes", "image": "Images/Carrot Cake.jpg", "desc": "Spiced carrot sponge with cream cheese frosting.", "allergens": ["Gluten", "Dairy", "Eggs", "Tree nuts"] },
+    { "name": "Red Velvet Slice", "price": 260, "category": "Cakes", "image": "Images/Red Velvet Slice.jpg", "desc": "Velvety cocoa sponge with tangy frosting.", "allergens": ["Gluten", "Dairy", "Eggs"] },
+    { "name": "Cheesecake", "price": 300, "category": "Cakes", "image": "Images/Cheesecake.jpg", "desc": "Creamy baked cheesecake on a biscuit base.", "allergens": ["Gluten", "Dairy", "Eggs"] },
+
+    { "name": "Banana Bread", "price": 180, "category": "Bread & Loaves", "image": "Images/Banana Bread.jpg", "desc": "Moist loaf made with ripe Kenyan bananas.", "allergens": ["Gluten", "Dairy", "Eggs", "Tree nuts"] },
+    { "name": "Sweet Potato Loaf", "price": 200, "category": "Bread & Loaves", "image": "Images/Sweet Potato Loaf.jpg", "desc": "Soft, lightly spiced loaf made with local sweet potato.", "allergens": ["Gluten", "Dairy", "Eggs"] },
+    { "name": "Fruit Scone", "price": 120, "category": "Bread & Loaves", "image": "Images/Fruit Scone.jpg", "desc": "Tender scone with sultanas, best with jam and tea.", "allergens": ["Gluten", "Dairy", "Eggs"] },
+
+    { "name": "Choc Chip Cookie", "price": 80, "category": "Cookies & Bites", "image": "Images/Choc Chip Cookie.jpg", "desc": "Crisp edges, gooey chocolate centre.", "allergens": ["Gluten", "Dairy", "Eggs", "Soy"] },
+    { "name": "Kenyan Shortbread", "price": 70, "category": "Cookies & Bites", "image": "Images/Kenyan Shortbread.jpg", "desc": "Buttery, crumbly biscuit made for dunking in tea.", "allergens": ["Gluten", "Dairy"] },
+    { "name": "Blueberry Muffin", "price": 140, "category": "Cookies & Bites", "image": "Images/Blueberry Muffin.jpg", "desc": "Bursting with blueberries under a sugar crust.", "allergens": ["Gluten", "Dairy", "Eggs"] },
+    { "name": "Chocolate Brownie", "price": 150, "category": "Cookies & Bites", "image": "Images/Chocolate Brownie.jpg", "desc": "Dense, fudgy and deeply chocolatey.", "allergens": ["Gluten", "Dairy", "Eggs", "Soy"] }
+  ]
+}
