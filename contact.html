@@ -1,11 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Kahawa Culture</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Kahawa Culture</title>
+  <link rel="icon" href="Images/Favicon.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="menu.css">
+ 
 </head>
-<body>
-    
+<body class="menu-page contact-page">
+
+  <!-- PASTE your nav from Index.html here -->
+
+  <header class="menu-hero">
+    <p class="menu-kicker">Hodi · May we come in?</p>
+    <h1>Contact Us</h1>
+    <p class="menu-tagline">Questions, orders or just saying hello? We'd love to hear from you.</p>
+    <p id="open-status" class="open-status"></p>
+  </header>
+  <div class="kente-band"></div>
+
+  <main class="contact-wrap">
+
+    <section class="contact-grid">
+      <a class="contact-card" href="tel:+254702708946">
+        <span class="ci">📞</span><h3>Call us</h3><p>0702 708 946</p>
+      </a>
+      <a class="contact-card" href="https://wa.me/254702708946" target="_blank" rel="noopener">
+        <span class="ci">💬</span><h3>WhatsApp</h3><p>Order or ask a question</p>
+      </a>
+      <a class="contact-card" href="mailto:hello@kahawaculture.co.ke">
+        <span class="ci">✉️</span><h3>Email</h3><p>hello@kahawaculture.co.ke</p>
+      </a>
+      <article class="contact-card">
+        <span class="ci">📍</span><h3>Visit us</h3><p>Your shop address here</p>
+      </article>
+    </section>
+
+    <section class="social-row">
+      <h2>Follow the Culture</h2>
+      <div class="social-links">
+        <a href="https://www.tiktok.com/@KahawaCulture" target="_blank" rel="noopener">🎵 TikTok · @KahawaCulture</a>
+        <a href="https://x.com/KahawaCulture" target="_blank" rel="noopener">𝕏 Twitter · @KahawaCulture</a>
+      </div>
+    </section>
+
+    <section class="info-grid">
+      <div class="info-box">
+        <h2>Opening Hours</h2>
+        <table class="hours-table">
+          <caption class="sr-only">Opening hours</caption>
+          <tbody>
+            <tr><td>Monday – Friday</td><td>7:00 AM – 8:00 PM</td></tr>
+            <tr><td>Saturday</td><td>8:00 AM – 9:00 PM</td></tr>
+            <tr><td>Sunday</td><td>9:00 AM – 6:00 PM</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="info-box">
+        <h2>Quick Answers</h2>
+        <details><summary>Do you deliver?</summary><p>Yes. Choose delivery when you order (KSh 100 fee).</p></details>
+        <details><summary>Can I order ahead?</summary><p>Yes. Order from the menu and pick up at the shop.</p></details>
+        <details><summary>Do you cater for allergies?</summary><p>Tell us when ordering. See the allergy info on our home page.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <!-- PASTE your footer from Index.html here -->
+
+  <script src="theme.js"></script>
+  <script>
+    const hours = { 0:[9,18], 1:[7,20], 2:[7,20], 3:[7,20], 4:[7,20], 5:[7,20], 6:[8,21] };
+    const fmt = h => (h % 12 || 12) + (h < 12 ? " AM" : " PM");
+    const now = new Date();
+    const [open, close] = hours[now.getDay()];
+    const hr = now.getHours() + now.getMinutes() / 60;
+    const status = document.getElementById("open-status");
+    const isOpen = hr >= open && hr < close;
+    status.textContent = isOpen ? `● Open now · until ${fmt(close)}` : "● Closed now · see hours below";
+    status.classList.add(isOpen ? "is-open" : "is-closed");
+  </script>
 </body>
 </html>

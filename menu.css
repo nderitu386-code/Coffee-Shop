@@ -18,6 +18,53 @@
   --m-accent: #e0864f;
 }
 
+/* ===== NAV on dark-theme pages ===== */
+.menu-page nav {
+  background: rgba(20, 10, 6, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: none;
+  padding: 12px 0;
+}
+
+/* kente strip hanging under the nav */
+.menu-page nav::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; top: 100%;
+  height: 8px;
+  background: repeating-linear-gradient(90deg,
+    var(--m-accent) 0 24px, var(--m-gold) 24px 32px,
+    #29150F 32px 56px, var(--m-gold) 56px 64px);
+}
+
+.menu-page nav ul li a {
+  color: var(--m-cream);
+  letter-spacing: 1px;
+  padding: 6px 2px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.25s, border-color 0.25s;
+}
+.menu-page nav ul li a:hover,
+.menu-page nav ul li a[aria-current="page"] {
+  color: var(--m-gold);
+  border-bottom-color: var(--m-gold);
+}
+
+.menu-page .admin-link a { color: var(--m-gold); }
+.menu-page .admin-link a:hover { color: var(--m-cream); }
+
+.menu-page #theme-toggle {
+  width: 38px; height: 38px;
+  padding: 0;
+  border: 2px solid var(--m-gold);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--m-gold);
+  font-size: 18px;
+}
+.menu-page #theme-toggle:hover { background: var(--m-gold); color: #29150F; }
+
+
 body.menu-page {
   font-family: "Montserrat", Arial, sans-serif;
   color: var(--m-cream);

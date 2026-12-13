@@ -68,3 +68,21 @@ document.addEventListener("DOMContentLoaded", function () {
     setInterval(updateChristmasCountdown, 1000);
 });
 
+(() => {
+  const root = document.documentElement;
+  const btn = document.getElementById("theme-toggle");
+
+  const saved = localStorage.getItem("theme");
+  if (saved) root.dataset.theme = saved;
+
+  const sync = () => {
+    if (btn) btn.textContent = root.dataset.theme === "dark" ? "☀️" : "🌙";
+  };
+  sync();
+
+  if (btn) btn.addEventListener("click", () => {
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    localStorage.setItem("theme", root.dataset.theme);
+    sync();
+  });
+})();
