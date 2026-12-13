@@ -13,20 +13,18 @@
   <!-- teammates: add your own CSS file here, e.g. coffee.css / meals.css -->
 </head>
 <body class="menu-page">
-<nav >
-        <ul>
-            <li><a href="Index.html">Home</a></li>
-            <li><a href="Menu.html">Menu</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="about_us.html">About Us</a></li>
-            <li><a href="Feedback.html">Feedback</a></li>
-            <li><button id="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button></li>
-            <div class="admin-link">
-                <li><a href="admin.html">Staff Portal</a></li>
-    </div>
-            
-        </ul>
-    </nav>
+<nav>
+  <button id="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+  <ul>
+    <li><a href="Index.html">Home</a></li>
+    <li><a href="Menu.html">Menu</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="about_us.html">About Us</a></li>
+    <li><a href="Feedback.html">Feedback</a></li>
+    <li class="admin-item"><a href="admin.html">Staff Portal</a></li>
+  </ul>
+</nav>
 
   <header class="menu-hero">
     <p class="menu-kicker">Karibu · Welcome</p>
@@ -77,10 +75,6 @@
               <textarea id="od-notes" rows="2" placeholder="e.g. no nuts, please"></textarea>
             </label>
 
-            <div class="choices">
-              <label class="choice"><input type="radio" name="od-method" value="0" checked> Pick up <small>Free</small></label>
-              <label class="choice"><input type="radio" name="od-method" value="100"> Delivery <small>+KSh 100</small></label>
-            </div>
 
             <p class="od-total">Total: KSh <output id="od-total">0</output></p>
             <div class="od-buttons">
@@ -98,10 +92,70 @@
 
   </main>
 
-  <div id="cart-chip" class="cart-chip" aria-live="polite"></div>
+  <div id="cart-chip" class="cart-chip" role="button" tabindex="0"></div>
+<dialog id="checkout-dialog">
+  <form id="checkout-form">
+    <h2>Your Order</h2>
+    <ul id="co-items"></ul>
 
-  <script src="Script.js"></script>
-  <script src="bakery.js"></script>
+    <label class="field">Your name
+      <input type="text" id="co-name" required>
+    </label>
+    <label class="field">Phone (M-Pesa)
+      <input type="tel" id="co-phone" pattern="0[17][0-9]{8}" placeholder="07XXXXXXXX" required>
+    </label>
+
+    <fieldset>
+      <legend>Collection</legend>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="co-method" value="pickup" checked> Pick up <small>Free</small></label>
+        <label class="choice"><input type="radio" name="co-method" value="delivery"> Delivery <small>Price by area</small></label>
+      </div>
+    </fieldset>
+
+    <div id="co-delivery" hidden>
+      <label class="field">Delivery area
+        <select id="co-zone">
+          <option value="" data-fee="0">Choose your area…</option>
+          <option value="Town centre" data-fee="100">Town centre · KSh 100</option>
+          <option value="Nearby estates" data-fee="200">Nearby estates (within 5 km) · KSh 200</option>
+          <option value="Outskirts" data-fee="350">Outskirts (5–15 km) · KSh 350</option>
+          <option value="Far away" data-fee="500">Far away (15 km+) · KSh 500</option>
+        </select>
+      </label>
+      <label class="field">Street / landmark
+        <input type="text" id="co-address" placeholder="e.g. Opposite the petrol station">
+      </label>
+      <button type="button" id="co-locate" class="ghost">📍 Share my location</button>
+      <small id="co-geo"></small>
+    </div>
+
+    <fieldset>
+      <legend>Payment</legend>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="co-pay" value="mpesa" checked> M-Pesa</label>
+        <label class="choice"><input type="radio" name="co-pay" value="cash"> Pay on pickup / delivery</label>
+      </div>
+    </fieldset>
+
+    <div class="co-summary">
+      <p>Items <span id="co-sub"></span></p>
+      <p>Delivery <span id="co-fee"></span></p>
+      <p class="co-total">Total <span id="co-total"></span></p>
+    </div>
+
+    <p id="co-msg" role="status"></p>
+    <div class="od-buttons">
+      <button type="button" id="co-close" class="ghost">Close</button>
+      <button type="submit" id="co-submit">Place order</button>
+    </div>
+  </form>
+</dialog>
+
+  <script src="store.js"></script>
+<script src="Script.js"></script>
+<script src="bakery.js"></script>
+<script src="checkout.js"></script>
 <section id="allergy">
   <h2>Allergy &amp; Dietary Information</h2>
   <p class="allergy-info">

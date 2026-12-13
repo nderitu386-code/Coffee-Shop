@@ -1,11 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staff Portal | Kahawa Culture</title>
+  <link rel="icon" href="Images/Favicon.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
 </head>
 <body>
-    
+
+  <!-- LOGIN -->
+  <main id="login-screen">
+    <form id="login-form" class="login-card">
+      <div class="kente"></div>
+      <img src="Images/Logo.jpeg" alt="Kahawa Culture logo" class="login-logo">
+      <h1>Staff Portal</h1>
+      <p class="muted">Karibu back. Sign in to manage orders.</p>
+      <label>Username
+        <input id="login-user" autocomplete="username" required>
+      </label>
+      <label>Password
+        <input id="login-pass" type="password" autocomplete="current-password" required>
+      </label>
+      <p id="login-error" role="alert"></p>
+      <button class="btn" type="submit">Sign in</button>
+      <small class="muted">Demo login: staff / kahawa2026</small>
+      <a href="Index.html">← Back to website</a>
+    </form>
+  </main>
+
+  <!-- PORTAL -->
+  <div id="app" hidden>
+    <aside class="sidebar">
+      <div class="brand"><h2>Kahawa Culture</h2><small>Staff Portal</small></div>
+      <div class="tabs">
+        <button class="tab active" data-tab="overview">📊 Overview</button>
+        <button class="tab" data-tab="orders">🧾 Orders <span id="new-badge" class="badge" hidden></span></button>
+        <button class="tab" data-tab="feedback">💬 Feedback</button>
+        <button class="tab" data-tab="menu">🥐 Menu</button>
+        <button class="tab" data-tab="data">🗂 Data</button>
+      </div>
+      <div class="side-foot">
+        <a href="Index.html">← Website</a>
+        <button id="logout" class="btn ghost">Log out</button>
+      </div>
+    </aside>
+
+    <main class="content">
+
+      <section class="panel" id="tab-overview">
+        <h2>Overview</h2>
+        <div class="stats">
+          <div class="stat"><span>New orders</span><b id="stat-new">0</b></div>
+          <div class="stat"><span>Orders today</span><b id="stat-today">0</b></div>
+          <div class="stat"><span>Sales today</span><b id="stat-revenue">KSh 0</b></div>
+          <div class="stat"><span>Avg rating</span><b id="stat-rating">—</b></div>
+        </div>
+        <h3>Sales, last 7 days</h3>
+        <div class="chart-box"><div id="chart" class="chart"></div></div>
+        <h3>Latest orders</h3>
+        <div id="recent-list" class="orders"></div>
+      </section>
+
+      <section class="panel" id="tab-orders" hidden>
+        <h2>Orders</h2>
+        <div class="toolbar">
+          <input id="o-search" type="search" placeholder="Search name, phone or order no.">
+          <select id="o-filter" aria-label="Filter by status">
+            <option value="all">All statuses</option>
+            <option>New</option><option>Preparing</option><option>Ready</option>
+            <option>Completed</option><option>Cancelled</option>
+          </select>
+          <button id="export-csv" class="btn ghost" type="button">⬇ Export CSV</button>
+        </div>
+        <div id="orders-list" class="orders"></div>
+      </section>
+
+      <section class="panel" id="tab-feedback" hidden>
+        <h2>Customer Feedback</h2>
+        <div id="feedback-list" class="fb-grid"></div>
+      </section>
+
+      <section class="panel" id="tab-menu" hidden>
+        <h2>Menu Control</h2>
+        <p class="muted">Tick "Sold out" and the item greys out on the customer menu.</p>
+        <div id="menu-list" class="menu-grid"></div>
+      </section>
+
+      <section class="panel" id="tab-data" hidden>
+        <h2>Data Tools</h2>
+        <p class="muted">Everything is stored in this browser (localStorage), so staff and customers must use the same address, e.g. <b>localhost:5500</b>.</p>
+        <div class="toolbar">
+          <button id="seed" class="btn" type="button">Load sample data</button>
+          <button id="unseed" class="btn ghost" type="button">Remove sample data</button>
+          <button id="clear-all" class="btn danger" type="button">Clear ALL orders &amp; feedback</button>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <dialog id="detail-dialog">
+    <div id="detail-body"></div>
+    <form method="dialog" class="dlg-buttons">
+      <button type="button" id="print-btn" class="btn ghost">🖨 Print</button>
+      <button class="btn">Close</button>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="store.js"></script>
+  <script src="admin.js"></script>
 </body>
 </html>

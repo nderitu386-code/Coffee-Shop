@@ -8,11 +8,14 @@ const categories = [
 
 const dialog = document.getElementById("order-dialog");
 const qtyInput = document.getElementById("od-qty");
-const chip = document.getElementById("cart-chip");
-const cart = [];
+
 let current = null;
 
 const slug = text => text.toLowerCase().replace(/[^a-z]+/g, "-");
+
+const soldOut = (() => {
+  try { return JSON.parse(localStorage.getItem("kc_soldout")) || []; } catch { return []; }
+})();
 
 // Fade tiles in as they scroll into view
 const reveal = new IntersectionObserver(entries => {
@@ -51,6 +54,7 @@ async function loadBakery() {
       items.forEach((item, index) => {
         const tile = document.createElement("article");
         tile.className = "tile";
+        if (soldOut.includes(item.name)) tile.classList.add("sold-out");
         tile.tabIndex = 0;
         tile.setAttribute("role", "button");
         tile.style.setProperty("--d", (index % 4) * 0.1 + "s");
@@ -65,8 +69,10 @@ async function loadBakery() {
             <p>${item.desc}</p>
             <span class="tile-cta">Order now</span>
           </div>`;
-        tile.addEventListener("click", () => openOrder(item));
-        tile.addEventListener("keydown", e => { if (e.key === "Enter") openOrder(item); });
+       if (!soldOut.includes(item.name)) {
+  tile.addEventListener("click", () => openOrder(item));
+  tile.addEventListener("keydown", e => { if (e.key === "Enter") openOrder(item); });
+}
         grid.appendChild(tile);
         reveal.observe(tile);
       });
@@ -97,23 +103,16 @@ function openOrder(item) {
 
 function updateTotal() {
   const qty = Number(qtyInput.value) || 1;
-  const fee = Number(document.querySelector('input[name="od-method"]:checked').value);
-  document.getElementById("od-total").textContent = current.price * qty + fee;
+  document.getElementById("od-total").textContent = current.price * qty;
 }
 
 function addToCart() {
-  cart.push({
+  KC.addToCart({
     name: current.name,
     price: current.price,
     qty: Number(qtyInput.value) || 1,
-    delivery: document.querySelector('input[name="od-method"]:checked').value === "100",
     notes: document.getElementById("od-notes").value.trim()
   });
-  const items = cart.reduce((sum, i) => sum + i.qty, 0);
-  const total = cart.reduce((sum, i) => sum + i.qty * i.price, 0);
-  chip.textContent = `🛒 ${items} item${items > 1 ? "s" : ""} · KSh ${total}`;
-  chip.classList.add("show");
-  chip.animate([{ transform: "scale(1.2)" }, { transform: "scale(1)" }], { duration: 250 });
 }
 
 document.getElementById("order-form").addEventListener("input", updateTotal);
