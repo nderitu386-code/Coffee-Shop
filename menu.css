@@ -346,3 +346,260 @@ body.menu-page {
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+
+/* ===== HEAVENLY COFFEE SECTION ===== */
+
+.coffee-section {
+    background: #F8E8CD;
+    padding: 55px 8%;
+    color: #29150F;
+}
+
+.coffee-head {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.coffee-head h2 {
+    color: #48291E;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    text-shadow: 1px 1px 2px #D9A078;
+}
+
+.coffee-head p {
+    color: #79513B;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.coffee-head em {
+    font-style: italic;
+}
+
+.coffee-section .tile-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.coffee-section .tile {
+    background: #FFF8EC;
+    border: 1px solid #D9A078;
+    border-radius: 14px;
+    overflow: hidden;
+    min-height: 0;
+    box-shadow: 0 5px 15px rgba(41, 21, 15, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.coffee-section .tile:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(41, 21, 15, 0.2);
+}
+
+.coffee-section .tile-img {
+    height: 175px;
+    overflow: hidden;
+}
+
+.coffee-section .tile-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.coffee-section .tile-body {
+    padding: 17px;
+}
+
+.coffee-section .tile-body h4 {
+    color: #48291E;
+    font-family: Georgia, serif;
+    font-size: 19px;
+}
+
+.coffee-section .tile-body p {
+    color: #79513B;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.coffee-section .tile-cta {
+    display: inline-block;
+    margin-top: 14px;
+    color: #A65F40;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 850px) {
+    .coffee-section .tile-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .coffee-section .tile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .coffee-head h2 {
+        font-size: 32px;
+    }
+}
+.coffee-section .tile-img {
+    height: 175px;
+    aspect-ratio: auto;
+    display: block;
+}
+
+.coffee-section .tile-img img {
+    display: block;
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    opacity: 1;
+    visibility: visible;
+}
+.coffee-section .coffee-photo {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    background: #E3C9A8;
+}
+
+.coffee-section .coffee-photo img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.coffee-section .coffee-photo .price-tag {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    z-index: 2;
+}
+
+.coffee-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #29150F;
+}
+
+.coffee-background {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+    opacity: 0.85;
+}
+.coffee-overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+background: linear-gradient(
+    rgba(41, 21, 15, 0.25),
+    rgba(41, 21, 15, 0.55)
+);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.coffee-section .cat-head,
+.coffee-section .tile-grid {
+    position: relative;
+    z-index: 1;
+}
+
+.coffee-section .coffee-head h2 {
+    color: #F8E8CD;
+}
+
+.coffee-section .coffee-head p {
+    color: #E3C9A8;
+}
+
+.coffee-beans {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+
+.coffee-beans span {
+    position: absolute;
+    bottom: -60px;
+    font-size: 38px;
+    opacity: 0.9;
+    filter: drop-shadow(0 2px 5px rgba(0,0,0,0.5));
+    animation: beanFloat 12s linear infinite;
+}
+
+
+.coffee-beans span:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.coffee-beans span:nth-child(2) {
+    left: 25%;
+    animation-delay: 3s;
+}
+
+.coffee-beans span:nth-child(3) {
+    left: 42%;
+    animation-delay: 6s;
+}
+
+.coffee-beans span:nth-child(4) {
+    left: 60%;
+    animation-delay: 2s;
+}
+
+.coffee-beans span:nth-child(5) {
+    left: 75%;
+    animation-delay: 5s;
+}
+
+.coffee-beans span:nth-child(6) {
+    left: 88%;
+    animation-delay: 8s;
+}
+
+.coffee-beans span:nth-child(7) {
+    left: 50%;
+    animation-delay: 9s;
+}
+
+@keyframes beanFloat {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    20% {
+        opacity: 0.55;
+    }
+    100% {
+        transform: translateY(-900px) rotate(360deg);
+        opacity: 0;
+    }
+}
