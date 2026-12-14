@@ -1,12 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
-    <link rel="stylesheet" href="styles.css">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Order - Kahawa Culture</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track Order | Kahawa Culture</title>
+  <link rel="icon" href="Images/Favicon.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="menu.css">
 </head>
-<body>
-    
+<body class="menu-page">
+
+  
+
+  <header class="menu-hero">
+    <p class="menu-kicker">Where's my order?</p>
+    <h1>Track Order</h1>
+    <p class="menu-tagline">Enter your order number and phone, or pick a recent order below.</p>
+  </header>
+  <div class="kente-band"></div>
+  <main class="track-wrap">
+    <section id="empty-state" hidden>
+      <div class="empty-card">
+        <span class="empty-icon">☕</span>
+        <h2>No orders yet</h2>
+        <p>Place an order from the menu and it will show up here automatically.</p>
+        <a class="go-menu" href="Menu.html">Browse the menu</a>
+      </div>
+    </section>
+
+    <section id="tracker" aria-live="polite" hidden></section>
+
+    <section id="mine" hidden>
+      <h3 class="sec-title">Your orders</h3>
+      <div id="mine-list" class="mine-list"></div>
+    </section>
+
+    <details class="lookup" id="lookup">
+      <summary>Track a different order</summary>
+      <form id="track-form" class="track-form">
+        <label class="field">Order number
+          <input id="t-id" placeholder="KC-123456">
+        </label>
+        <label class="field">Phone used to order
+          <input id="t-phone" type="tel" placeholder="07XXXXXXXX">
+        </label>
+        <button type="submit">Track</button>
+      </form>
+      <p id="t-msg" role="alert"></p>
+    </details>
+  </main>
+
+ <section id="Contact_Us">
+    <h2>Kahawa Culture☕</h2>
+    <p> Rooted in Africa. Brewed for everyone.</p>
+
+    <p><u>Contact Us</u></p>
+    <p>If you have any questions, suggestions, or inquiries, please don't hesitate to reach out to us. We value your feedback and look forward to hearing from you.</p>
+    <a href="contact.html">Contact Us   | </a>
+    <a href="Menu.html">Menu    | </a>
+    <a href="about_us.html">About Us</a>
+</section>
+<footer>
+    <p>&copy; 2026 Kahawa Culture. All rights reserved.</p>
+</footer>
+
+  <script src="store.js"></script>
+  <script src="Script.js"></script>
+  <script src="track.js"></script>
 </body>
 </html>

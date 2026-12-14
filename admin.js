@@ -4,7 +4,7 @@
   const money = n => "KSh " + Number(n || 0).toLocaleString();
   const when = iso => new Date(iso).toLocaleString("en-KE",
     { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
-  const STATUSES = ["New", "Preparing", "Ready", "Completed", "Cancelled"];
+ const STATUSES = ["New", "Preparing", "Ready", "Out for delivery", "Completed", "Cancelled"];
   const USER = "staff", PASS = "kahawa2026";   // demo only
   let lastCount = null;
 
@@ -42,7 +42,7 @@
   function orderCard(o) {
     const items = o.items.map(i => `${i.qty}× ${esc(i.name)}`).join(", ");
     const noted = o.items.some(i => i.notes);
-    return `<article class="order st-${o.status.toLowerCase()}">
+    return `<article class="order st-${o.status.toLowerCase().replace(/\s+/g, "-")}">
       <div class="o-head"><strong>${esc(o.id)}</strong>
         <span class="pill">${esc(o.method)}</span><time>${when(o.time)}</time></div>
       <p>${esc(o.customer.name)} · ${esc(o.customer.phone)}</p>
@@ -50,7 +50,7 @@
       ${noted ? '<p class="flag">⚠ Has allergy / notes</p>' : ""}
       <div class="o-foot"><strong>${money(o.total)}</strong>
         <select data-status="${esc(o.id)}" aria-label="Status">
-          ${STATUSES.map(s => `<option ${s === o.status ? "selected" : ""}>${s}</option>`).join("")}
+          ${STATUSES.filter(s => s !== "Out for delivery" || o.method === "delivery").map(s => `<option ${s === o.status ? "selected" : ""}>${s}</option>`).join("")}
         </select>
         <button data-view="${esc(o.id)}">Details</button></div>
     </article>`;

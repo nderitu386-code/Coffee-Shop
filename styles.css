@@ -86,109 +86,50 @@ height: auto;
     font-style: italic;
 }
 
-nav ul {
-    list-style-type: none;
-    padding: 0;
-    margin-top: 0px;
-    text-align: center;
-    margin-bottom: 0px;
-}
-
+/* ===== NAV ===== */
 nav {
-    position: sticky;
-    top: 0;
-    background-color: #F8E8CD;
-    z-index: 100;
-    text-align: center;
-    padding: 6px 0;
-    border-bottom: 3px solid #A65F40;
+  position: sticky; top: 0; z-index: 100;
+  padding: 6px 0; text-align: center;
+  background-color: #F8E8CD; border-bottom: 3px solid #A65F40;
 }
-nav ul li {
-    display: inline;
-    margin: 0 12px;
-}
-
+nav ul { margin: 0; padding: 0; list-style: none; text-align: center; }
+nav ul li { display: inline; margin: 0 12px; }
 nav ul li a {
-    color: #29150F;
-    text-decoration: none;
-    font-weight: bold;
+  padding: 6px 2px; color: #29150F; font-weight: bold; text-decoration: none;
+  border-bottom: 2px solid transparent; transition: color 0.2s, border-color 0.2s;
 }
+nav ul li a:hover, nav ul li a[aria-current="page"] { color: #A65F40; border-bottom-color: #A65F40; }
 
 nav #theme-toggle {
-  position: absolute;
-  left: 15px;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 38px;
-  height: 38px;
-  padding: 0;
-  background: transparent;
-  color: #A65F40;
-  border: 2px solid #A65F40;
-  border-radius: 50%;
-  font-size: 18px;
+  position: absolute; left: 15px; top: 50%; transform: translateY(-50%);
+  width: 38px; height: 38px; padding: 0; font-size: 18px;
+  background: transparent; color: #A65F40; border: 2px solid #A65F40; border-radius: 50%;
 }
 nav #theme-toggle:hover { background: #A65F40; color: #fff; }
 
-nav .admin-item {
-  position: absolute;
-  right: 15px;
-  top: 50%;
-  transform: translateY(-50%);
-  margin: 0;
-}
+nav .admin-item { position: absolute; right: 15px; top: 50%; transform: translateY(-50%); margin: 0; }
 nav .admin-item a { color: #5F2308; font-size: 13px; letter-spacing: 1px; }
+nav .admin-item a:hover { color: #A65F40; border-bottom-color: #A65F40; }
 
 .nav-toggle { display: none; }
 
 @media (max-width: 960px) {
   nav { min-height: 52px; }
-
   .nav-toggle {
-    display: block;
-    position: absolute;
-    right: 12px;
-    top: 6px;
-    padding: 2px 12px;
-    font-size: 26px;
-    background: transparent;
-    color: #29150F;
+    display: block; position: absolute; right: 12px; top: 6px;
+    padding: 2px 12px; font-size: 26px; background: transparent; color: #29150F;
   }
   .nav-toggle:hover { background: transparent; }
-
-  /* compact card under the burger */
   nav ul {
-    display: none;
-    position: absolute;
-    top: calc(100% + 6px);
-    right: 10px;
-    left: auto;
-    width: 210px;
-    padding: 6px;
-    background: #29150F;
-    border: 2px solid #E0B04A;
-    border-radius: 12px;
+    display: none; position: absolute; top: calc(100% + 6px); right: 10px; width: 210px;
+    padding: 6px; background: #29150F; border: 2px solid #E0B04A; border-radius: 12px;
     box-shadow: 0 10px 22px rgba(0, 0, 0, 0.4);
   }
   nav.open ul { display: block; animation: drop 0.2s ease; }
-
   nav ul li { display: block; margin: 0; }
-  nav ul li a {
-    display: block;
-    padding: 7px 12px;
-    font-size: 14px;
-    text-align: left;
-    color: #F8E8CD;
-    border-radius: 8px;
-  }
+  nav ul li a { display: block; padding: 7px 12px; font-size: 14px; text-align: left; color: #F8E8CD; border: 0; border-radius: 8px; }
   nav ul li a:hover { background: rgba(224, 176, 74, 0.18); color: #E0B04A; }
-
-  nav .admin-item {
-    position: static;
-    transform: none;
-    margin-top: 4px;
-    border-top: 1px dashed rgba(224, 176, 74, 0.5);
-  }
+  nav .admin-item { position: static; transform: none; margin-top: 4px; border-top: 1px dashed rgba(224, 176, 74, 0.5); }
   nav .admin-item a { color: #E0B04A; }
 }
 
