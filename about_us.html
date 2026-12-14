@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html>
 <head>
@@ -7,22 +6,26 @@
 
     <title>About Us | Coffee Shop</title>
 
+    <link rel="stylesheet" href="about us.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
 <header>
-    <nav>
-        <h2>CAFE</h2>
-
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="menu.html">Menu</a></li>
-        
-            <a href="contact.html">Contact</a>
-        </ul>
-    </nav>
+  <nav>
+  <button id="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+  <ul>
+    <li><a href="Index.html">Home</a></li>
+    <li><a href="Menu.html">Menu</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="Order.html">Track Order</a></li>
+    <li><a href="about_us.html">About Us</a></li>
+    <li><a href="Feedback.html">Feedback</a></li>
+    <li class="admin-item"><a href="admin.html">Staff Portal</a></li>
+  </ul>
+</nav>
 </header>
 <section class="hero" id="About_Hero">
 
@@ -40,6 +43,7 @@
 
         <a href="menu.html" class="btn">Explore Our Menu</a>
 
+
     </div>
 
     
@@ -47,58 +51,101 @@
 </section>
 
 
-
 <section class="our-story">
 
     <h2>Our Story</h2>
 
-    <div class="story-content">
+    <div class="story-layout">
 
-        <h3>Where It All Began</h3>
+        <div class="story-content">
 
-        <p>
-            Every great story begins with a simple idea.
-            Coffee Shop was born from a passion for coffee
-            and a desire to create a place where people
-            could come together, share conversations and
-            enjoy life's little moments.
-        </p>
+            <h3>Where It All Began</h3>
 
-        <h3>Our Journey</h3>
+            <p>
+                Every great story begins with a simple idea.
+                Coffee Shop was born from a passion for coffee
+                and a desire to create a place where people
+                could come together, share conversations and
+                enjoy life's little moments.
+            </p>
 
-        <p>
-            What started as a small dream gradually grew
-            into a welcoming coffee destination. From
-            carefully selecting our coffee to creating
-            a warm atmosphere, every step has been guided
-            by our love for quality and hospitality.
-            Today, we continue to grow while staying true
-            to the values that inspired us from the beginning.
-        </p>
+            <h3>Our Journey</h3>
 
-        <h3>Our Achievements</h3>
+            <p>
+                What started as a small dream gradually grew
+                into a welcoming coffee destination. From
+                carefully selecting our coffee to creating
+                a warm atmosphere, every step has been guided
+                by our love for quality and hospitality.
+                Today, we continue to grow while staying true
+                to the values that inspired us from the beginning.
+            </p>
 
-        <ul>
-            <li>Building a welcoming space for coffee lovers.</li>
-            <li>Creating a menu of quality coffee and delicious treats.</li>
-            <li>Growing a community of loyal customers.</li>
-            <li>Making every visit a memorable experience.</li>
-        </ul>
+            <h3>Our Achievements</h3>
 
-       <h3>Our Philosophy</h3>
+            <ul>
+                <li>Building a welcoming space for coffee lovers.</li>
+                <li>Creating a menu of quality coffee and delicious treats.</li>
+                <li>Growing a community of loyal customers.</li>
+                <li>Making every visit a memorable experience.</li>
+            </ul>
 
-<blockquote>
-    "Great coffee brings people together,
-    but great moments make them stay."
-</blockquote>
+            <h3>Our Philosophy</h3>
 
-<p class="quote-author">
-    — The Coffee Shop Team
-</p>
+            <blockquote>
+                "Great coffee brings people together,
+                but great moments make them stay."
+            </blockquote>
+
+            <p class="quote-author">
+                — The Coffee Shop Team
+            </p>
+
+        </div>
+
+        <div class="story-image">
+            <img src="Images/out story.jpeg" alt="A cozy coffee shop">
+        </div>
 
     </div>
 
 </section>
+ 
+
+<!-- OUR CAFE GALLERY -->
+
+<section class="about-gallery">
+
+    <h2>A Glimpse of Kahawa Culture</h2>
+
+    <p>Good coffee, delicious food and beautiful moments.</p>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="Images/Cappuchino.jpg" alt="Freshly brewed coffee">
+            <h3>Our Coffee</h3>
+            <p>Every cup is made to make your day special.</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="Images/our space.jpeg" alt="Cozy coffee shop interior">
+            <h3>Our Space</h3>
+            <p>A cozy place to relax, connect and enjoy.</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="Images/breakfast.jpeg" alt="Delicious breakfast">
+            <h3>Our Food</h3>
+            <p>Delicious meals prepared with care.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
 
 <section class="mission-vision">
 
