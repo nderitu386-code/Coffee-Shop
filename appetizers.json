@@ -1,0 +1,12 @@
+{
+  "appetizers": [
+    {
+      "name": "Spiced Beef Samosas (3 pcs)",
+      "category": "Kenyan Bites",
+      "price": 180,
+      "image": "images/Samosa.jpg",
+      "desc": "Crispy golden pastry pockets filled with minced beef, coriander, and warm coastal spices.",
+      "allergens": ["Gluten"]
+    }
+  ]
+}

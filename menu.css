@@ -86,7 +86,7 @@ body.menu-page {
     radial-gradient(circle at 50% 0%, rgba(224, 176, 74, 0.2), transparent 60%),
     linear-gradient(var(--m-bg-2), var(--m-bg));
 }
-.menu-kicker, .bakery-kicker {
+.menu-kicker, .bakery-kicker .appetizer-kicker {
   margin: 0 0 8px;
   font-size: 13px;
   letter-spacing: 6px;
@@ -110,18 +110,33 @@ body.menu-page {
   color: #e8d5b9;
 }
 
-.jump-chips { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.jump-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
 .jump-chips a {
-  padding: 8px 20px;
+  padding: 7px 16px;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.3;
   border: 2px solid var(--m-gold);
   border-radius: 999px;
   color: var(--m-cream);
   text-decoration: none;
   font-weight: bold;
-  letter-spacing: 1px;
-  transition: all 0.25s;
+  letter-spacing: 0.5px;
+  transition: background 0.25s, color 0.25s, transform 0.25s;
 }
-.jump-chips a:hover { background: var(--m-gold); color: #29150F; transform: translateY(-3px); }
+
+.jump-chips a:hover {
+  background: var(--m-gold);
+  color: #29150F;
+  transform: translateY(-2px);
+}
 
 .kente-band {
   height: 22px;
@@ -130,11 +145,22 @@ body.menu-page {
     #29150F 32px 56px, var(--m-gold) 56px 64px);
 }
 
-/* ===== BAKERY (section 2) ===== */
-#bakery { padding: 70px 5% 90px; text-align: center; }
+/* ===== BAKERY & APPETIZERS ===== */
+#bakery,
+#appetizers {
+  padding: 60px 5% 80px;
+  text-align: center;
+  font-family: "Montserrat", Arial, sans-serif;
+}
 
-.bakery-head { max-width: 760px; margin: 0 auto 50px; }
-.bakery-head h2 {
+.bakery-head,
+.appetizer-head {
+  max-width: 760px;
+  margin: 0 auto 40px;
+}
+
+.bakery-head h2,
+.appetizer-head h2 {
   margin: 0;
   font-family: "Kaushan Script", cursive;
   font-weight: 400;
@@ -142,8 +168,25 @@ body.menu-page {
   color: var(--m-gold);
   text-shadow: 3px 3px 0 #29150F;
 }
-.bakery-head p { font-size: 18px; line-height: 1.7; }
-.bakery-head .jump-chips { margin-top: 22px; }
+
+.bakery-head p,
+.appetizer-head p {
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--m-cream);
+}
+
+.bakery-kicker,
+.appetizer-kicker {
+  margin: 0 0 8px;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 13px;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: var(--m-gold);
+}
+.bakery-head .jump-chips , .appetizer-head .jump-chips{ margin-top: 22px; }
 
 .cat-block { max-width: 1300px; margin: 0 auto 80px; scroll-margin-top: 80px; }
 .cat-head { margin-bottom: 30px; }
@@ -153,7 +196,12 @@ body.menu-page {
   font-weight: 400;
   font-size: clamp(36px, 6vw, 58px);
 }
-.cat-head p { margin: 4px 0 14px; font-style: italic; color: var(--m-gold); }
+.cat-head p {
+  margin: 4px 0 14px;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-style: italic;
+  color: var(--m-gold);
+}
 .cat-head .kente-band { max-width: 280px; height: 10px; margin: 0 auto; border-radius: 99px; }
 
 .tile-grid {
@@ -238,7 +286,7 @@ body.menu-page {
 .tile:hover .tile-cta::after { margin-left: 8px; }
 
 /* ORDER POP-UP */
-#order-dialog {
+#order-dialog, #app-order-dialog {
   width: min(94vw, 460px);
   padding: 0;
   max-height: 90vh;
@@ -250,11 +298,11 @@ body.menu-page {
   border: 3px solid var(--m-gold);
   border-radius: 20px;
 }
-#order-dialog[open] { animation: pop 0.3s ease; }
+#order-dialog[open], #app-order-dialog[open] { animation: pop 0.3s ease; }
 @keyframes pop { from { opacity: 0; transform: scale(0.9) translateY(20px); } }
-#order-dialog::backdrop { background: rgba(20, 10, 6, 0.8); backdrop-filter: blur(4px); }
+#order-dialog::backdrop, #app-order-dialog::backdrop { background: rgba(20, 10, 6, 0.8); backdrop-filter: blur(4px); }
 
-#od-img { display: block; width: 100%; height: 200px; object-fit: cover; }
+#od-img, #app-od-img { display: block; width: 100%; height: 200px; object-fit: cover; }
 .od-body { padding: 20px 24px 24px; }
 .od-body h3 {
   margin: 0 0 4px;

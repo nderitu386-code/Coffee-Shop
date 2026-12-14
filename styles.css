@@ -916,3 +916,59 @@ a.contact-card:hover { transform: translateY(-10px); border-color: var(--m-gold)
 .info-box details { border-bottom: 1px dashed rgba(224, 176, 74, 0.4); padding: 10px 0; }
 .info-box summary { cursor: pointer; font-weight: bold; }
 .info-box details p { margin: 8px 0 0; opacity: 0.85; }
+
+/* ===== DARK MODE OVERRIDES FOR INDEX.HTML ===== */
+[data-theme="dark"] body {
+  background-color: #140a06;
+  color: #f3e6d5;
+}
+
+[data-theme="dark"] #header,
+[data-theme="dark"] nav {
+  background-color: #1e1410;
+  color: #f3e6d5;
+}
+
+[data-theme="dark"] #header p,
+[data-theme="dark"] nav ul li a,
+[data-theme="dark"] .nav-toggle {
+  color: #f3e6d5;
+}
+
+[data-theme="dark"] nav .admin-item a {
+  color: #E0B04A;
+}
+
+[data-theme="dark"] #Welcome_to_KC {
+  background-color: #241610;
+  color: #f3e6d5;
+}
+
+[data-theme="dark"] #Welcome_to_KC h2,
+[data-theme="dark"] #Feedback h2 {
+  color: #E0B04A;
+}
+
+[data-theme="dark"] #Customer_Favourites {
+  background-color: #1a120d;
+}
+
+[data-theme="dark"] .Favourite_Product {
+  background-color: #2e1b12;
+  border-color: #5a4132;
+  color: #f3e6d5;
+}
+
+[data-theme="dark"] .Favourite_Product h3 {
+  color: #E0B04A;
+}
+
+[data-theme="dark"] #Feedback {
+  background-color: #1e1410;
+  color: #f3e6d5;
+}
+
+[data-theme="dark"] #Feedback blockquote {
+  background-color: #2e1b12;
+  color: #f3e6d5;
+}

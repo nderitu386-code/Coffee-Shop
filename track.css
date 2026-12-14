@@ -77,3 +77,38 @@
   .road { padding-top: 44px; }
   .road-bar { top: 57px; }
 }
+
+/* ===== DARK MODE FOR TRACK ORDER ===== */
+[data-theme="dark"] .track-card,
+[data-theme="dark"] .empty-card {
+  background: #2e1b12;
+  color: #f3e6d5;
+}
+
+[data-theme="dark"] .t-now {
+  color: #E0B04A;
+}
+
+[data-theme="dark"] .road-bar {
+  background: #4a3225;
+}
+
+[data-theme="dark"] .dot {
+  background: #1e1410;
+  border-color: #7a6552;
+}
+
+[data-theme="dark"] .mine-item {
+  background: #2e1b12;
+  border-color: #5a4132;
+  color: #f3e6d5;
+}
+
+[data-theme="dark"] .lookup {
+  background: #2e1b12;
+  color: #f3e6d5;
+}
+
+[data-theme="dark"] .lookup summary {
+  color: #E0B04A;
+}

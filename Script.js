@@ -72,6 +72,25 @@ document.addEventListener("DOMContentLoaded", function () {
 (() => {
   const root = document.documentElement;
   const nav = document.querySelector("nav");
+  const moon = document.getElementById("theme-toggle");
+
+  // Apply saved theme immediately even if a page has no <nav>
+  const saved = localStorage.getItem("theme");
+  if (saved) root.dataset.theme = saved;
+
+  const sync = () => {
+    if (moon) moon.textContent = root.dataset.theme === "dark" ? "☀️" : "🌙";
+  };
+  sync();
+
+  if (moon) {
+    moon.addEventListener("click", () => {
+      root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+      localStorage.setItem("theme", root.dataset.theme);
+      sync();
+    });
+  }
+
   if (!nav) return;
 
   // Hamburger
@@ -86,37 +105,4 @@ document.addEventListener("DOMContentLoaded", function () {
     nav.querySelectorAll("ul a").forEach(a =>
       a.addEventListener("click", () => setOpen(false)));
   }
-
-  // Dark mode toggle
-  const moon = document.getElementById("theme-toggle");
-  const saved = localStorage.getItem("theme");
-  if (saved) root.dataset.theme = saved;
-  const sync = () => {
-    if (moon) moon.textContent = root.dataset.theme === "dark" ? "☀️" : "🌙";
-  };
-  sync();
-  if (moon) moon.addEventListener("click", () => {
-    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
-    localStorage.setItem("theme", root.dataset.theme);
-    sync();
-  });
-})();
-
-(() => {
-  const root = document.documentElement;
-  const btn = document.getElementById("theme-toggle");
-
-  const saved = localStorage.getItem("theme");
-  if (saved) root.dataset.theme = saved;
-
-  const sync = () => {
-    if (btn) btn.textContent = root.dataset.theme === "dark" ? "☀️" : "🌙";
-  };
-  sync();
-
-  if (btn) btn.addEventListener("click", () => {
-    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
-    localStorage.setItem("theme", root.dataset.theme);
-    sync();
-  });
 })();
