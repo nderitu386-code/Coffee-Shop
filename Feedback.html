@@ -5,24 +5,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kahawa Culture - Customer Feedback</title>
+
+    <title>Kahawa Culture | Customer Feedback</title>
 
     <style>
         * {
             box-sizing: border-box;
         }
+
         body {
             margin: 0;
             font-family: Georgia, 'Times New Roman', serif;
             color: #29150F;
-            background-color: #29150F;
+            background: #F8E8CD;
         }
 
-        /* BACKGROUND IMAGE AND OVERLAY */
+        /* HEADER */
+
+        .site-header {
+            background: #29150F;
+            color: #F8E8CD;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .brand {
+            font-size: 25px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #F8E8CD;
+            text-decoration: none;
+        }
+
+        .brand span {
+            color: #D9A078;
+        }
+
+        .site-nav {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .site-nav a {
+            color: #F8E8CD;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .site-nav a:hover,
+        .site-nav a.active {
+            color: #D9A078;
+        }
+
+        /* FEEDBACK SECTION */
 
         #Feedback {
             min-height: 100vh;
-            padding: 60px 7%;
+            padding: 65px 7% 80px;
 
             background-image:
                 linear-gradient(
@@ -40,7 +85,13 @@
             align-items: center;
         }
 
-        /* PAGE HEADING */
+        .hero-label {
+            color: #D9A078;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 12px;
+            margin-bottom: 12px;
+        }
 
         #Feedback h1 {
             color: #F8E8CD;
@@ -74,18 +125,12 @@
             width: 100%;
             max-width: 700px;
             padding: 40px;
-
-            background: rgba(248, 232, 205, 0.96);
-
+            background: rgba(248, 232, 205, 0.97);
             border: 1px solid #D9A078;
             border-radius: 18px;
-
             box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45);
-
             text-align: left;
         }
-
-        /* FORM HEADINGS */
 
         .feedback-form h2 {
             color: #48291E;
@@ -106,8 +151,6 @@
             line-height: 1.7;
         }
 
-        /* CUSTOMER DETAILS */
-
         .feedback-form label {
             color: #48291E;
             font-weight: bold;
@@ -121,16 +164,12 @@
             padding: 15px;
             margin-top: 9px;
             margin-bottom: 15px;
-
             border: 1px solid #C89B73;
             border-radius: 9px;
-
             background: #FFFCF6;
             color: #29150F;
-
             font-family: Arial, sans-serif;
             font-size: 14px;
-
             transition: 0.3s ease;
         }
 
@@ -152,14 +191,11 @@
             display: flex;
             align-items: center;
             gap: 10px;
-
             margin: 12px 0;
             padding: 13px 15px;
-
             background: #FFFCF6;
             border: 1px solid #E3C9A8;
             border-radius: 9px;
-
             transition: 0.3s ease;
         }
 
@@ -170,6 +206,10 @@
 
         .rating-option input[type="radio"] {
             accent-color: #A65F40;
+            cursor: pointer;
+        }
+
+        .rating-option label {
             cursor: pointer;
         }
 
@@ -189,14 +229,11 @@
         .coffee-rating label {
             background: #FFFCF6;
             color: #A65F40;
-
             border: 1px solid #D9A078;
             padding: 14px 20px;
             border-radius: 10px;
-
             cursor: pointer;
             font-size: 17px;
-
             transition: 0.3s ease;
         }
 
@@ -220,11 +257,9 @@
             padding: 15px 25px;
             border: none;
             border-radius: 8px;
-
             cursor: pointer;
             font-weight: bold;
             font-size: 14px;
-
             margin: 12px 8px 0 0;
             transition: 0.3s ease;
         }
@@ -250,12 +285,204 @@
             transform: translateY(-3px);
         }
 
+        #feedbackMessage {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #48291E;
+        }
+
+        /* CUSTOMER REVIEWS */
+
+        .reviews-section {
+            padding: 65px 7%;
+            background: #F8E8CD;
+            text-align: center;
+        }
+
+        .reviews-heading {
+            color: #48291E;
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        .reviews-intro {
+            color: #795515;
+            font-size: 15px;
+            margin-bottom: 35px;
+        }
+
+        .review-summary {
+            max-width: 330px;
+            margin: 0 auto 35px;
+            padding: 22px;
+            background: #FFFCF6;
+            border: 1px solid #E3C9A8;
+            border-radius: 15px;
+        }
+
+        .review-summary strong {
+            display: block;
+            font-size: 42px;
+            color: #48291E;
+        }
+
+        .review-stars {
+            color: #D99B24;
+            font-size: 21px;
+            letter-spacing: 3px;
+            margin: 8px 0;
+        }
+
+        .review-summary small {
+            color: #795515;
+        }
+
+        .reviews-grid {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+            text-align: left;
+        }
+
+        .review-card {
+            background: #FFFCF6;
+            padding: 25px;
+            border: 1px solid #E3C9A8;
+            border-radius: 15px;
+            box-shadow: 0 8px 22px rgba(41, 21, 15, 0.08);
+            transition: 0.3s ease;
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(41, 21, 15, 0.15);
+        }
+
+        .reviewer-info {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .reviewer-photo {
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #D9A078;
+        }
+
+        .reviewer-name {
+            color: #48291E;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .review-date {
+            color: #987D65;
+            font-size: 12px;
+            margin-top: 5px;
+        }
+
+        .review-card .review-stars {
+            margin: 17px 0 10px;
+            font-size: 18px;
+        }
+
+        .review-comment {
+            color: #624638;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .sample-note {
+            color: #987D65;
+            font-size: 12px;
+            margin-top: 28px;
+            font-style: italic;
+        }
+
+        /* FOOTER */
+
+        .site-footer {
+            background: #29150F;
+            color: #F8E8CD;
+            padding: 40px 7% 20px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            gap: 35px;
+            flex-wrap: wrap;
+            padding-bottom: 30px;
+        }
+
+        .footer-brand {
+            max-width: 330px;
+        }
+
+        .footer-brand h2 {
+            margin: 0 0 12px;
+            color: #F8E8CD;
+            font-size: 25px;
+        }
+
+        .footer-brand h2 span {
+            color: #D9A078;
+        }
+
+        .footer-brand p {
+            color: #D9C4AC;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        .footer-links h3 {
+            color: #D9A078;
+            font-size: 16px;
+            margin-top: 0;
+        }
+
+        .footer-links a {
+            display: block;
+            color: #F8E8CD;
+            text-decoration: none;
+            margin: 10px 0;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #D9A078;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(248, 232, 205, 0.2);
+            padding-top: 18px;
+            text-align: center;
+            color: #D9C4AC;
+            font-size: 13px;
+        }
+
         /* MOBILE RESPONSIVENESS */
 
-        @media screen and (max-width: 600px) {
+        @media screen and (max-width: 650px) {
+
+            .site-header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .site-nav {
+                justify-content: center;
+                gap: 15px;
+            }
 
             #Feedback {
-                padding: 35px 15px;
+                padding: 40px 15px;
                 background-attachment: scroll;
             }
 
@@ -285,32 +512,61 @@
                 width: 100%;
                 margin: 8px 0;
             }
+
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .reviews-heading {
+                font-size: 27px;
+            }
+
+            .footer-content {
+                flex-direction: column;
+            }
         }
 
     </style>
-=======
-<head>
-    <title>Kahawa Culture | Customer Feedback</title>
->>>>>>> c3a29d11148ab4ff0eb7011f0c1ab1b8373d630e
 </head>
 
 <body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <a href="Index.html" class="brand">
+            Kahawa <span>Culture</span>
+        </a>
+
+        <nav class="site-nav">
+            <a href="Index.html">Home</a>
+            <a href="Menu.html">Our Menu</a>
+            <a href="about_us.html">About Us</a>
+            <a href="Feedback.html" class="active">Feedback</a>
+        </nav>
+
+    </header>
+
 
     <!-- FEEDBACK SECTION -->
 
     <section id="Feedback">
 
-        <h1>Customer Feedback</h1>
+        <div class="hero-label">Your voice matters</div>
+
+        <h1>We'd Love to Hear From You</h1>
 
         <p>
             Thank you for visiting Kahawa Culture!
             <br>
-            We would love to hear about your experience.
+            Share your experience and help us make every cup better.
         </p>
+
 
         <!-- FEEDBACK FORM -->
 
-        <form class="feedback-form">
+        <form class="feedback-form" id="feedbackForm">
 
             <!-- CUSTOMER DETAILS -->
 
@@ -323,10 +579,12 @@
                 id="name"
                 name="name"
                 placeholder="Enter your full name"
+                minlength="2"
+                maxlength="60"
+                pattern="[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ' -]*"
+                title="Enter a valid name using letters, spaces, apostrophes or hyphens."
                 required
             >
-
-            <br><br>
 
             <label for="email">Email Address:</label>
 
@@ -335,14 +593,16 @@
                 id="email"
                 name="email"
                 placeholder="Enter your email address"
+                maxlength="100"
                 required
             >
+
 
             <!-- SERVICE RATING -->
 
             <h2>Rate Our Service</h2>
 
-            <p>How would you rate our service?</p>
+            <p>How would you rate your experience with us?</p>
 
             <div class="rating-option">
                 <input type="radio" id="excellent"
@@ -367,6 +627,7 @@
                     name="service" value="Poor">
                 <label for="poor">Poor</label>
             </div>
+
 
             <!-- COFFEE RATING -->
 
@@ -398,6 +659,7 @@
 
             </div>
 
+
             <!-- CUSTOMER COMMENTS -->
 
             <h2>Your Comments</h2>
@@ -406,26 +668,294 @@
                 Tell us about your experience:
             </label>
 
-            <br><br>
-
             <textarea
                 id="comments"
                 name="comments"
                 rows="5"
-                placeholder="Write your feedback here..."
+                minlength="10"
+                maxlength="500"
+                placeholder="Tell us what you loved or what we could improve..."
+                title="Your feedback should contain at least 10 characters."
+                required
             ></textarea>
 
-            <br><br>
 
-            <!-- SUBMIT AND RESET BUTTONS -->
+            <!-- FORM BUTTONS -->
 
             <input type="submit" value="Submit Feedback">
 
             <input type="reset" value="Clear Form">
 
+            <p id="feedbackMessage" aria-live="polite"></p>
+
         </form>
 
     </section>
+
+
+    <!-- CUSTOMER REVIEWS SECTION -->
+
+    <section class="reviews-section">
+
+        <h2 class="reviews-heading">What People Are Saying</h2>
+
+        <p class="reviews-intro">
+            A little love from our coffee-loving community.
+        </p>
+
+        <div class="review-summary">
+            <strong>4.8/5</strong>
+            <div class="review-stars">★★★★★</div>
+            <small>Sample rating display</small>
+        </div>
+
+
+        <div class="reviews-grid">
+
+            <!-- REVIEW ONE -->
+
+            <article class="review-card">
+
+                <div class="reviewer-info">
+
+                    <img
+                        src="https://randomuser.me/api/portraits/women/44.jpg"
+                        alt="Illustrative customer portrait"
+                        class="reviewer-photo"
+                    >
+
+                    <div>
+                        <div class="reviewer-name">Wanjiku M.</div>
+                        <div class="review-date">Sample review</div>
+                    </div>
+
+                </div>
+
+                <div class="review-stars">★★★★★</div>
+
+                <p class="review-comment">
+                    The coffee is absolutely wonderful!
+                    I love the warm atmosphere and the
+                    beautiful presentation. Definitely worth visiting!
+                </p>
+
+            </article>
+
+
+            <!-- REVIEW TWO -->
+
+            <article class="review-card">
+
+                <div class="reviewer-info">
+
+                    <img
+                        src="https://randomuser.me/api/portraits/men/32.jpg"
+                        alt="Illustrative customer portrait"
+                        class="reviewer-photo"
+                    >
+
+                    <div>
+                        <div class="reviewer-name">Brian K.</div>
+                        <div class="review-date">Sample review</div>
+                    </div>
+
+                </div>
+
+                <div class="review-stars">★★★★☆</div>
+
+                <p class="review-comment">
+                    Great coffee, friendly service and
+                    a lovely place to relax. I would
+                    definitely come back again!
+                </p>
+
+            </article>
+
+
+            <!-- REVIEW THREE -->
+
+            <article class="review-card">
+
+                <div class="reviewer-info">
+
+                    <img
+                        src="https://randomuser.me/api/portraits/women/68.jpg"
+                        alt="Illustrative customer portrait"
+                        class="reviewer-photo"
+                    >
+
+                    <div>
+                        <div class="reviewer-name">Aisha N.</div>
+                        <div class="review-date">Sample review</div>
+                    </div>
+
+                </div>
+
+                <div class="review-stars">★★★★★</div>
+
+                <p class="review-comment">
+                    Such a lovely experience! The pastries
+                    and coffee make the perfect combination.
+                    Everything feels thoughtfully prepared.
+                </p>
+
+            </article>
+
+
+            <!-- REVIEW FOUR -->
+
+            <article class="review-card">
+
+                <div class="reviewer-info">
+
+                    <img
+                        src="https://randomuser.me/api/portraits/men/75.jpg"
+                        alt="Illustrative customer portrait"
+                        class="reviewer-photo"
+                    >
+
+                    <div>
+                        <div class="reviewer-name">Kevin T.</div>
+                        <div class="review-date">Sample review</div>
+                    </div>
+
+                </div>
+
+                <div class="review-stars">★★★★☆</div>
+
+                <p class="review-comment">
+                    A great place for coffee lovers.
+                    The menu has lovely options and
+                    the service makes the experience even better.
+                </p>
+
+            </article>
+
+        </div>
+
+        <p class="sample-note">
+            These are illustrative sample reviews and ratings,
+            not verified customer testimonials.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <h2>Kahawa <span>Culture</span></h2>
+
+                <p>
+                    More than coffee, it's a culture.
+                    Enjoy freshly prepared favourites,
+                    warm moments and a taste worth remembering.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Explore</h3>
+
+                <a href="Index.html">Home</a>
+                <a href="Menu.html">Our Menu</a>
+                <a href="about_us.html">About Us</a>
+                <a href="Feedback.html">Customer Feedback</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            &copy; 2026 Kahawa Culture. All rights reserved.
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT FORM VALIDATION -->
+
+    <script>
+
+        const feedbackForm = document.getElementById("feedbackForm");
+        const feedbackMessage = document.getElementById("feedbackMessage");
+
+        feedbackForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const comments = document.getElementById("comments").value.trim();
+
+            // Validate name
+
+            if (name.length < 2) {
+                alert("Please enter your full name.");
+                return;
+            }
+
+            // Validate email
+
+            const email = document.getElementById("email").value.trim();
+
+            if (!feedbackForm.elements.email.checkValidity()) {
+                alert("Please enter a valid email address.");
+                return;
+            }
+
+            // Validate service rating
+
+            if (!feedbackForm.querySelector('input[name="service"]:checked')) {
+                alert("Please select a service rating.");
+                return;
+            }
+
+            // Validate coffee rating
+
+            if (!feedbackForm.querySelector('input[name="rating"]:checked')) {
+                alert("Please rate our coffee.");
+                return;
+            }
+
+            // Validate comments
+
+            if (comments.length < 10) {
+                alert("Your feedback must contain at least 10 characters.");
+                return;
+            }
+
+            if (comments.length > 500) {
+                alert("Your feedback cannot exceed 500 characters.");
+                return;
+            }
+
+            // Display success message
+
+            feedbackMessage.textContent =
+                "Thank you, " + name + "! Your feedback has passed validation.";
+
+            feedbackMessage.style.color = "#48291E";
+            feedbackMessage.style.fontWeight = "bold";
+
+            // Clear the form after successful validation
+
+            feedbackForm.reset();
+
+        });
+
+        // Clear the success message when the form is reset
+
+        feedbackForm.addEventListener("reset", function() {
+            feedbackMessage.textContent = "";
+        });
+
+    </script>
 
 </body>
 </html>
