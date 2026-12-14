@@ -39,41 +39,36 @@
   </header>
   <div class="kente-band"></div>
 
-  <main class="menu-wrap">
-<!-- SECTION 1: COFFEE MENU -->
-<section id="coffee" class="coffee-section">
+<main class="menu-wrap">
 
-<!-- SECTION 1: COFFEE -->
-<section id="coffee" class="coffee-section">
-  <video class="coffee-background" autoplay muted loop playsinline>
-    <source src="Images/Coffee-bag%20mp4.mp4" type="video/mp4">
-</video>
+    <!-- SECTION 1: COFFEE (teammate) -->
+    <section id="coffee" class="coffee-section">
+      <video class="coffee-background" autoplay muted loop playsinline>
+        <source src="Images/Coffee-bag%20mp4.mp4" type="video/mp4">
+      </video>
 
-<div class="coffee-overlay"></div>
-<div class="coffee-beans">
-    <span>🫘</span>
-    <span>🫘</span>
-    <span>🫘</span>
-    <span>🫘</span>
-    <span>🫘</span>
-    <span>🫘</span>
-    <span>🫘</span>
-</div>
-    <div class="cat-head coffee-head">
+      <div class="coffee-overlay"></div>
+      <div class="coffee-beans">
+        <span>🫘</span>
+        <span>🫘</span>
+        <span>🫘</span>
+        <span>🫘</span>
+        <span>🫘</span>
+        <span>🫘</span>
+        <span>🫘</span>
+      </div>
+
+      <div class="cat-head coffee-head">
         <h2>Heavenly Coffee</h2>
         <p><em>A little warmth, a little sweetness, and a whole lot of happiness.
         Discover your perfect cup, freshly prepared with love.</em></p>
         <div class="kente-band"></div>
-    </div>
+      </div>
 
-    <div id="coffee-content" class="tile-grid"></div>
-</section>
+      <div id="coffee-content" class="tile-grid"></div>
+    </section>
 
-<!-- SECTION 2: BAKERY -->
-<section id="bakery">
-
-
-    <!-- SECTION 2: bakery (you) -->
+    <!-- SECTION 2: BAKERY (you) -->
     <section id="bakery">
       <div class="bakery-head">
         <p class="bakery-kicker">Fresh from our ovens</p>
@@ -104,7 +99,6 @@
               <textarea id="od-notes" rows="2" placeholder="e.g. no nuts, please"></textarea>
             </label>
 
-
             <p class="od-total">Total: KSh <output id="od-total">0</output></p>
             <div class="od-buttons">
               <button value="cancel" class="ghost">Cancel</button>
@@ -115,8 +109,44 @@
       </dialog>
     </section>
 
-    <!-- SECTION 3: appetizers (teammate) -->
+    <!-- SECTION 3: APPETIZERS (teammate) -->
     <section id="appetizers">
+      <div class="appetizer-head">
+        <p class="appetizer-kicker">Hearty &amp; Savoury</p>
+        <h2>Meals &amp; Appetizers</h2>
+        <p>Crisp bites, spiced samosas, and filling plates made fresh to pair with your brew.</p>
+        <div id="appetizer-chips" class="jump-chips"></div>
+      </div>
+
+      <div id="appetizer-content"></div>
+
+      <dialog id="app-order-dialog">
+        <form method="dialog" id="app-order-form">
+          <img id="app-od-img" alt="">
+          <div class="od-body">
+            <h3 id="app-od-name"></h3>
+            <p id="app-od-desc"></p>
+            <p class="od-allergens">Contains: <span id="app-od-allergens"></span></p>
+
+            <div class="qty-row">
+              <span>Quantity</span>
+              <button type="button" id="app-qty-minus" aria-label="Fewer">−</button>
+              <input type="number" id="app-od-qty" min="1" value="1">
+              <button type="button" id="app-qty-plus" aria-label="More">+</button>
+            </div>
+
+            <label class="field">Allergies / notes
+              <textarea id="app-od-notes" rows="2" placeholder="e.g. extra pili pili on the side"></textarea>
+            </label>
+
+            <p class="od-total">Total: KSh <output id="app-od-total">0</output></p>
+            <div class="od-buttons">
+              <button value="cancel" class="ghost">Cancel</button>
+              <button value="confirm">Add to order</button>
+            </div>
+          </div>
+        </form>
+      </dialog>
     </section>
 
   </main>

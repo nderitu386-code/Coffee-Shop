@@ -112,3 +112,75 @@
 [data-theme="dark"] .lookup summary {
   color: #E0B04A;
 }
+
+/* ===== FIX LIGHT & DARK TEXT CONTRAST ON TRACK ORDER ===== */
+.menu-page .sec-title {
+  color: var(--m-gold, #E0B04A);
+}
+
+.track-card,
+.empty-card,
+.lookup {
+  color: #29150F;
+}
+
+.track-card p,
+.track-card td,
+.empty-card p,
+.lookup label {
+  color: #29150F;
+}
+
+.t-placed {
+  color: #5a4132;
+}
+
+/* Dark mode overrides */
+[data-theme="dark"] .track-card,
+[data-theme="dark"] .empty-card {
+  background: #2e1b12;
+  color: #f3e6d5;
+}
+
+[data-theme="dark"] .track-card p,
+[data-theme="dark"] .track-card td,
+[data-theme="dark"] .empty-card p,
+[data-theme="dark"] .lookup label {
+  color: #f3e6d5;
+}
+
+[data-theme="dark"] .t-placed {
+  color: #c9b59c;
+}
+
+[data-theme="dark"] .t-now,
+[data-theme="dark"] .empty-card h2,
+[data-theme="dark"] .lookup summary {
+  color: #E0B04A;
+}
+
+[data-theme="dark"] .road-bar {
+  background: #4a3225;
+}
+
+[data-theme="dark"] .dot {
+  background: #1e1410;
+  border-color: #7a6552;
+}
+
+[data-theme="dark"] .mine-item {
+  background: #2e1b12;
+  border-color: #5a4132;
+  color: #f3e6d5;
+}
+
+[data-theme="dark"] .lookup {
+  background: #2e1b12;
+  color: #f3e6d5;
+}
+
+[data-theme="dark"] .track-form input {
+  background: #1e1410;
+  color: #f3e6d5;
+  border-color: #5a4132;
+}

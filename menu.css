@@ -651,3 +651,36 @@ background: linear-gradient(
         opacity: 0;
     }
 }
+
+/* ===== PROTECT CARD SIZE & DARK MODE FROM SECTION OVERRIDES ===== */
+#bakery .tile-grid,
+#appetizers .tile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 28px;
+}
+
+#bakery .tile,
+#appetizers .tile {
+  background: var(--m-tile);
+  color: var(--m-tile-text);
+  width: 100%;
+  max-width: none;
+}
+
+#bakery .tile-img,
+#appetizers .tile-img {
+  aspect-ratio: 4 / 5;
+  height: auto;
+}
+
+[data-theme="dark"] .menu-page .tile {
+  background: var(--m-tile);
+  color: var(--m-tile-text);
+  border-color: var(--m-border);
+}
+
+[data-theme="dark"] .menu-page .tile-body h4,
+[data-theme="dark"] .menu-page .tile-body p {
+  color: var(--m-tile-text);
+}
