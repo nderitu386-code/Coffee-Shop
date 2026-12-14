@@ -5,6 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Kahawa Culture | Customer Feedback</title>
 
     <style>
@@ -62,7 +63,7 @@
             color: #D9A078;
         }
 
-        /* FEEDBACK HERO */
+        /* FEEDBACK SECTION */
 
         #Feedback {
             min-height: 100vh;
@@ -284,6 +285,125 @@
             transform: translateY(-3px);
         }
 
+        #feedbackMessage {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #48291E;
+        }
+
+        /* CUSTOMER REVIEWS */
+
+        .reviews-section {
+            padding: 65px 7%;
+            background: #F8E8CD;
+            text-align: center;
+        }
+
+        .reviews-heading {
+            color: #48291E;
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        .reviews-intro {
+            color: #795515;
+            font-size: 15px;
+            margin-bottom: 35px;
+        }
+
+        .review-summary {
+            max-width: 330px;
+            margin: 0 auto 35px;
+            padding: 22px;
+            background: #FFFCF6;
+            border: 1px solid #E3C9A8;
+            border-radius: 15px;
+        }
+
+        .review-summary strong {
+            display: block;
+            font-size: 42px;
+            color: #48291E;
+        }
+
+        .review-stars {
+            color: #D99B24;
+            font-size: 21px;
+            letter-spacing: 3px;
+            margin: 8px 0;
+        }
+
+        .review-summary small {
+            color: #795515;
+        }
+
+        .reviews-grid {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+            text-align: left;
+        }
+
+        .review-card {
+            background: #FFFCF6;
+            padding: 25px;
+            border: 1px solid #E3C9A8;
+            border-radius: 15px;
+            box-shadow: 0 8px 22px rgba(41, 21, 15, 0.08);
+            transition: 0.3s ease;
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(41, 21, 15, 0.15);
+        }
+
+        .reviewer-info {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .reviewer-photo {
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #D9A078;
+        }
+
+        .reviewer-name {
+            color: #48291E;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .review-date {
+            color: #987D65;
+            font-size: 12px;
+            margin-top: 5px;
+        }
+
+        .review-card .review-stars {
+            margin: 17px 0 10px;
+            font-size: 18px;
+        }
+
+        .review-comment {
+            color: #624638;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .sample-note {
+            color: #987D65;
+            font-size: 12px;
+            margin-top: 28px;
+            font-style: italic;
+        }
+
         /* FOOTER */
 
         .site-footer {
@@ -349,7 +469,8 @@
 
         /* MOBILE RESPONSIVENESS */
 
-        @media screen and (max-width: 600px) {
+        @media screen and (max-width: 650px) {
+
             .site-header {
                 justify-content: center;
                 text-align: center;
@@ -392,133 +513,18 @@
                 margin: 8px 0;
             }
 
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .reviews-heading {
+                font-size: 27px;
+            }
+
             .footer-content {
                 flex-direction: column;
             }
         }
-
-/* CUSTOMER REVIEWS */
-
-.reviews-section {
-    padding: 65px 7%;
-    background: #F8E8CD;
-    text-align: center;
-}
-
-.reviews-heading {
-    color: #48291E;
-    font-size: 34px;
-    margin-bottom: 10px;
-}
-
-.reviews-intro {
-    color: #795515;
-    font-size: 15px;
-    margin-bottom: 35px;
-}
-
-.review-summary {
-    max-width: 330px;
-    margin: 0 auto 35px;
-    padding: 22px;
-    background: #FFFCF6;
-    border: 1px solid #E3C9A8;
-    border-radius: 15px;
-}
-
-.review-summary strong {
-    display: block;
-    font-size: 42px;
-    color: #48291E;
-}
-
-.review-stars {
-    color: #D99B24;
-    font-size: 21px;
-    letter-spacing: 3px;
-    margin: 8px 0;
-}
-
-.review-summary small {
-    color: #795515;
-}
-
-.reviews-grid {
-    max-width: 1100px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 22px;
-    text-align: left;
-}
-
-.review-card {
-    background: #FFFCF6;
-    padding: 25px;
-    border: 1px solid #E3C9A8;
-    border-radius: 15px;
-    box-shadow: 0 8px 22px rgba(41, 21, 15, 0.08);
-    transition: 0.3s ease;
-}
-
-.review-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 28px rgba(41, 21, 15, 0.15);
-}
-
-.reviewer-info {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-}
-
-.reviewer-photo {
-    width: 58px;
-    height: 58px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 3px solid #D9A078;
-}
-
-.reviewer-name {
-    color: #48291E;
-    font-weight: bold;
-    font-size: 16px;
-}
-
-.review-date {
-    color: #987D65;
-    font-size: 12px;
-    margin-top: 5px;
-}
-
-.review-card .review-stars {
-    margin: 17px 0 10px;
-    font-size: 18px;
-}
-
-.review-comment {
-    color: #624638;
-    font-size: 14px;
-    line-height: 1.8;
-}
-
-.sample-note {
-    color: #987D65;
-    font-size: 12px;
-    margin-top: 28px;
-    font-style: italic;
-}
-
-@media (max-width: 650px) {
-    .reviews-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .reviews-heading {
-        font-size: 27px;
-    }
-}
 
     </style>
 </head>
@@ -542,6 +548,7 @@
 
     </header>
 
+
     <!-- FEEDBACK SECTION -->
 
     <section id="Feedback">
@@ -556,9 +563,12 @@
             Share your experience and help us make every cup better.
         </p>
 
+
         <!-- FEEDBACK FORM -->
 
-        <form class="feedback-form">
+        <form class="feedback-form" id="feedbackForm">
+
+            <!-- CUSTOMER DETAILS -->
 
             <h2>Your Details</h2>
 
@@ -569,6 +579,10 @@
                 id="name"
                 name="name"
                 placeholder="Enter your full name"
+                minlength="2"
+                maxlength="60"
+                pattern="[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ' -]*"
+                title="Enter a valid name using letters, spaces, apostrophes or hyphens."
                 required
             >
 
@@ -579,8 +593,12 @@
                 id="email"
                 name="email"
                 placeholder="Enter your email address"
+                maxlength="100"
                 required
             >
+
+
+            <!-- SERVICE RATING -->
 
             <h2>Rate Our Service</h2>
 
@@ -610,6 +628,9 @@
                 <label for="poor">Poor</label>
             </div>
 
+
+            <!-- COFFEE RATING -->
+
             <h2>Rate Our Coffee</h2>
 
             <p>How many stars would you give our coffee?</p>
@@ -638,6 +659,9 @@
 
             </div>
 
+
+            <!-- CUSTOMER COMMENTS -->
+
             <h2>Your Comments</h2>
 
             <label for="comments">
@@ -648,146 +672,173 @@
                 id="comments"
                 name="comments"
                 rows="5"
-                placeholder="Write your feedback here..."
+                minlength="10"
+                maxlength="500"
+                placeholder="Tell us what you loved or what we could improve..."
+                title="Your feedback should contain at least 10 characters."
+                required
             ></textarea>
 
+
+            <!-- FORM BUTTONS -->
+
             <input type="submit" value="Submit Feedback">
+
             <input type="reset" value="Clear Form">
+
+            <p id="feedbackMessage" aria-live="polite"></p>
 
         </form>
 
     </section>
 
-<!-- CUSTOMER REVIEWS SECTION -->
 
-<section class="reviews-section">
+    <!-- CUSTOMER REVIEWS SECTION -->
 
-    <h2 class="reviews-heading">What People Are Saying</h2>
+    <section class="reviews-section">
 
-    <p class="reviews-intro">
-        A little love from our coffee-loving community.
-    </p>
+        <h2 class="reviews-heading">What People Are Saying</h2>
 
-    <div class="review-summary">
-        <strong>4.8/5</strong>
-        <div class="review-stars">★★★★★</div>
-        <small>Sample rating display</small>
-    </div>
+        <p class="reviews-intro">
+            A little love from our coffee-loving community.
+        </p>
 
-    <div class="reviews-grid">
-
-        <!-- REVIEW ONE -->
-
-        <article class="review-card">
-
-            <div class="reviewer-info">
-                <img
-                    src="https://randomuser.me/api/portraits/women/44.jpg"
-                    alt="Illustrative customer portrait"
-                    class="reviewer-photo">
-
-                <div>
-                    <div class="reviewer-name">Wanjiku M.</div>
-                    <div class="review-date">Sample review</div>
-                </div>
-            </div>
-
+        <div class="review-summary">
+            <strong>4.8/5</strong>
             <div class="review-stars">★★★★★</div>
+            <small>Sample rating display</small>
+        </div>
 
-            <p class="review-comment">
-                The coffee is absolutely wonderful!
-                I love the warm atmosphere and the
-                beautiful presentation. Definitely worth visiting!
-            </p>
 
-        </article>
+        <div class="reviews-grid">
 
-        <!-- REVIEW TWO -->
+            <!-- REVIEW ONE -->
 
-        <article class="review-card">
+            <article class="review-card">
 
-            <div class="reviewer-info">
-                <img
-                    src="https://randomuser.me/api/portraits/men/32.jpg"
-                    alt="Illustrative customer portrait"
-                    class="reviewer-photo">
+                <div class="reviewer-info">
 
-                <div>
-                    <div class="reviewer-name">Brian K.</div>
-                    <div class="review-date">Sample review</div>
+                    <img
+                        src="https://randomuser.me/api/portraits/women/44.jpg"
+                        alt="Illustrative customer portrait"
+                        class="reviewer-photo"
+                    >
+
+                    <div>
+                        <div class="reviewer-name">Wanjiku M.</div>
+                        <div class="review-date">Sample review</div>
+                    </div>
+
                 </div>
-            </div>
 
-            <div class="review-stars">★★★★☆</div>
+                <div class="review-stars">★★★★★</div>
 
-            <p class="review-comment">
-                Great coffee, friendly service and
-                a lovely place to relax. I would
-                definitely come back again!
-            </p>
+                <p class="review-comment">
+                    The coffee is absolutely wonderful!
+                    I love the warm atmosphere and the
+                    beautiful presentation. Definitely worth visiting!
+                </p>
 
-        </article>
+            </article>
 
-        <!-- REVIEW THREE -->
 
-        <article class="review-card">
+            <!-- REVIEW TWO -->
 
-            <div class="reviewer-info">
-                <img
-                    src="https://randomuser.me/api/portraits/women/68.jpg"
-                    alt="Illustrative customer portrait"
-                    class="reviewer-photo">
+            <article class="review-card">
 
-                <div>
-                    <div class="reviewer-name">Aisha N.</div>
-                    <div class="review-date">Sample review</div>
+                <div class="reviewer-info">
+
+                    <img
+                        src="https://randomuser.me/api/portraits/men/32.jpg"
+                        alt="Illustrative customer portrait"
+                        class="reviewer-photo"
+                    >
+
+                    <div>
+                        <div class="reviewer-name">Brian K.</div>
+                        <div class="review-date">Sample review</div>
+                    </div>
+
                 </div>
-            </div>
 
-            <div class="review-stars">★★★★★</div>
+                <div class="review-stars">★★★★☆</div>
 
-            <p class="review-comment">
-                Such a lovely experience! The pastries
-                and coffee make the perfect combination.
-                Everything feels thoughtfully prepared.
-            </p>
+                <p class="review-comment">
+                    Great coffee, friendly service and
+                    a lovely place to relax. I would
+                    definitely come back again!
+                </p>
 
-        </article>
+            </article>
 
-        <!-- REVIEW FOUR -->
 
-        <article class="review-card">
+            <!-- REVIEW THREE -->
 
-            <div class="reviewer-info">
-                <img
-                    src="https://randomuser.me/api/portraits/men/75.jpg"
-                    alt="Illustrative customer portrait"
-                    class="reviewer-photo">
+            <article class="review-card">
 
-                <div>
-                    <div class="reviewer-name">Kevin T.</div>
-                    <div class="review-date">Sample review</div>
+                <div class="reviewer-info">
+
+                    <img
+                        src="https://randomuser.me/api/portraits/women/68.jpg"
+                        alt="Illustrative customer portrait"
+                        class="reviewer-photo"
+                    >
+
+                    <div>
+                        <div class="reviewer-name">Aisha N.</div>
+                        <div class="review-date">Sample review</div>
+                    </div>
+
                 </div>
-            </div>
 
-            <div class="review-stars">★★★★☆</div>
+                <div class="review-stars">★★★★★</div>
 
-            <p class="review-comment">
-                A great place for coffee lovers.
-                The menu has lovely options and
-                the service makes the experience even better.
-            </p>
+                <p class="review-comment">
+                    Such a lovely experience! The pastries
+                    and coffee make the perfect combination.
+                    Everything feels thoughtfully prepared.
+                </p>
 
-        </article>
+            </article>
 
-    </div>
 
-    <p class="sample-note">
-        These are illustrative sample reviews and ratings,
-        not verified customer testimonials.
-    </p>
+            <!-- REVIEW FOUR -->
 
-</section>
+            <article class="review-card">
+
+                <div class="reviewer-info">
+
+                    <img
+                        src="https://randomuser.me/api/portraits/men/75.jpg"
+                        alt="Illustrative customer portrait"
+                        class="reviewer-photo"
+                    >
+
+                    <div>
+                        <div class="reviewer-name">Kevin T.</div>
+                        <div class="review-date">Sample review</div>
+                    </div>
+
+                </div>
+
+                <div class="review-stars">★★★★☆</div>
+
+                <p class="review-comment">
+                    A great place for coffee lovers.
+                    The menu has lovely options and
+                    the service makes the experience even better.
+                </p>
+
+            </article>
+
+        </div>
+
+        <p class="sample-note">
+            These are illustrative sample reviews and ratings,
+            not verified customer testimonials.
+        </p>
+
+    </section>
 
 
     <!-- FOOTER -->
@@ -797,20 +848,26 @@
         <div class="footer-content">
 
             <div class="footer-brand">
+
                 <h2>Kahawa <span>Culture</span></h2>
+
                 <p>
                     More than coffee, it's a culture.
                     Enjoy freshly prepared favourites,
                     warm moments and a taste worth remembering.
                 </p>
+
             </div>
 
             <div class="footer-links">
+
                 <h3>Explore</h3>
+
                 <a href="Index.html">Home</a>
                 <a href="Menu.html">Our Menu</a>
                 <a href="about_us.html">About Us</a>
                 <a href="Feedback.html">Customer Feedback</a>
+
             </div>
 
         </div>
@@ -821,6 +878,84 @@
 
     </footer>
 
+
+    <!-- JAVASCRIPT FORM VALIDATION -->
+
+    <script>
+
+        const feedbackForm = document.getElementById("feedbackForm");
+        const feedbackMessage = document.getElementById("feedbackMessage");
+
+        feedbackForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const comments = document.getElementById("comments").value.trim();
+
+            // Validate name
+
+            if (name.length < 2) {
+                alert("Please enter your full name.");
+                return;
+            }
+
+            // Validate email
+
+            const email = document.getElementById("email").value.trim();
+
+            if (!feedbackForm.elements.email.checkValidity()) {
+                alert("Please enter a valid email address.");
+                return;
+            }
+
+            // Validate service rating
+
+            if (!feedbackForm.querySelector('input[name="service"]:checked')) {
+                alert("Please select a service rating.");
+                return;
+            }
+
+            // Validate coffee rating
+
+            if (!feedbackForm.querySelector('input[name="rating"]:checked')) {
+                alert("Please rate our coffee.");
+                return;
+            }
+
+            // Validate comments
+
+            if (comments.length < 10) {
+                alert("Your feedback must contain at least 10 characters.");
+                return;
+            }
+
+            if (comments.length > 500) {
+                alert("Your feedback cannot exceed 500 characters.");
+                return;
+            }
+
+            // Display success message
+
+            feedbackMessage.textContent =
+                "Thank you, " + name + "! Your feedback has passed validation.";
+
+            feedbackMessage.style.color = "#48291E";
+            feedbackMessage.style.fontWeight = "bold";
+
+            // Clear the form after successful validation
+
+            feedbackForm.reset();
+
+        });
+
+        // Clear the success message when the form is reset
+
+        feedbackForm.addEventListener("reset", function() {
+            feedbackMessage.textContent = "";
+        });
+
+    </script>
+
 </body>
 </html>
-</section>
